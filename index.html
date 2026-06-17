@@ -1,0 +1,1468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LawVriksh — Turn your case files into trusted case intelligence</title>
+  <meta name="description" content="LawVriksh turns your own case files into trusted case intelligence — digitize documents, extract facts, build chronology, and prepare source-linked drafts. Hindi-first, built for Indian legal practice." />
+  <link rel="icon" type="image/png" href="Assets/LawVrikshLOGO.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css?v=2" />
+  <link rel="stylesheet" href="css/walkthrough.css?v=10" />
+</head>
+<body>
+
+  <!-- ===== PRELOADER ===== -->
+  <div class="preloader" id="preloader" aria-hidden="true">
+    <div class="preloader-inner">
+      <img src="Assets/LawVrikshLOGO.png" alt="" class="preloader-logo" />
+      <span class="preloader-word">Law<em>Vriksh</em></span>
+    </div>
+  </div>
+
+  <!-- ===== GRAIN ===== -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand" aria-label="LawVriksh home">
+        <img src="Assets/LawVrikshLOGO.png" alt="" class="nav-logo" />
+        <span class="nav-wordmark">Law<em>Vriksh</em></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#top">Home</a>
+        <a href="product.html">Product</a>
+        <a href="enterprise.html">Enterprise</a>
+        <a href="#circulars">Circulars &amp; Notifications</a>
+        <a href="#">Pricing</a>
+        <a href="#">Blogs</a>
+        <a href="#founder">About Us</a>
+      </nav>
+      <div class="nav-right">
+        <a href="#cta" class="btn btn-primary btn-nav"><span>Secure Your Access</span></a>
+        <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- mobile menu -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav>
+      <a href="#top">Home</a>
+      <a href="product.html">Product</a>
+      <a href="enterprise.html">Enterprise</a>
+      <a href="#circulars">Circulars &amp; Notifications</a>
+      <a href="#">Pricing</a>
+      <a href="#">Blogs</a>
+      <a href="#founder">About Us</a>
+      <a href="#cta" class="btn btn-primary"><span>Secure Your Access</span></a>
+    </nav>
+  </div>
+
+  <main id="top">
+
+    <!-- ===== 1. HERO ===== -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="hero-arc"></div>
+      </div>
+      <div class="container hero-inner is-walkthrough">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">
+            <span class="eyebrow-dot"></span>
+            Built for Indian legal practice&nbsp;·&nbsp;Hindi-first&nbsp;·&nbsp;Source-linked
+          </p>
+          <h1 class="hero-headline">
+            <span class="split-words">Turn your own case files into</span>
+            <em class="split-words hero-em">trusted case intelligence.</em>
+          </h1>
+          <p class="hero-support">Your case file is your first research database.</p>
+          <p class="hero-sub">
+            LawVriksh helps advocates, chambers, and legal teams digitize case documents,
+            extract facts, build chronology, generate matter-wise insights, and prepare
+            source-linked drafts — from their own documents.
+          </p>
+          <div class="hero-actions">
+            <a href="#cta" class="btn btn-primary btn-lg" data-magnetic>
+              <span>Secure Your Access</span>
+              <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a href="enterprise.html" class="btn btn-ghost btn-lg">
+              <span>Explore for Enterprises</span>
+            </a>
+          </div>
+          <ul class="trust-line hero-trust">
+            <li>Privacy-first document handling</li>
+            <li>Source-linked answers</li>
+            <li><span class="flag-in" aria-hidden="true"></span> Hindi &amp; English documents</li>
+          </ul>
+        </div>
+
+        <!-- Flagship interactive demo: Source-Linked Ask -->
+        <!-- Flagship interactive demo: continuous product walkthrough -->
+        <div class="hero-demo" id="heroDemo">
+          <div class="wt" id="wtDemo" role="group" aria-roledescription="Interactive product walkthrough" aria-label="A guided, auto-playing tour of LawVriksh — one criminal matter (State vs Ramesh Kumar) followed from a scanned case file through verification, fact memory, a source-cited answer, and a drafted bail application. Hover or click to take control.">
+            <div class="wt-frame">
+              <!-- macOS window chrome -->
+              <div class="wt-titlebar">
+                <span class="wt-lights" aria-hidden="true"><i class="wt-l wt-l-r"></i><i class="wt-l wt-l-y"></i><i class="wt-l wt-l-g"></i></span>
+                <span class="wt-appname">
+                  <img src="Assets/LawVrikshLOGO.png" alt="" class="wt-applogo" />
+                  <b>LawVriksh</b><i class="wt-sep">·</i><span class="wt-screenname" id="wtScreen">Personal Database</span>
+                </span>
+                <span class="wt-matter"><span class="wt-matter-dot"></span>State vs Ramesh Kumar</span>
+              </div>
+
+              <div class="wt-stage" id="wtStage" aria-live="polite">
+
+                <!-- ============ BEAT 1 — UPLOAD (Personal Database) ============ -->
+                <section class="wt-screen wt-s1" data-beat="1" aria-label="Bring the case file in">
+                  <div class="wt-pdb">
+                    <!-- left filter sidebar -->
+                    <aside class="wt-pdb-side">
+                      <div class="wt-pdb-sgrp">
+                        <h5>File Type</h5>
+                        <button class="wt-pdb-srow"><span><i class="wt-fi wt-fi-pdf">PDF</i>PDF</span><em>21</em></button>
+                        <button class="wt-pdb-srow"><span><i class="wt-fi wt-fi-doc">DOC</i>Doc</span><em>2</em></button>
+                        <button class="wt-pdb-srow"><span><i class="wt-fi wt-fi-xls">XLS</i>Excel</span><em>1</em></button>
+                        <button class="wt-pdb-srow"><span><i class="wt-fi wt-fi-img">IMG</i>Image</span><em>0</em></button>
+                      </div>
+                      <div class="wt-pdb-sdiv"></div>
+                      <div class="wt-pdb-sgrp">
+                        <h5>Processing Status</h5>
+                        <button class="wt-pdb-srow"><span><i class="wt-cdot" style="background:#ef4444"></i>Needs Attention</span><em>3</em></button>
+                        <button class="wt-pdb-srow"><span><i class="wt-cdot" style="background:#eab308"></i>Processing</span><em>5</em></button>
+                        <button class="wt-pdb-srow"><span><i class="wt-cdot" style="background:#22c55e"></i>Ready</span><em>13</em></button>
+                      </div>
+                      <div class="wt-pdb-sdiv"></div>
+                      <div class="wt-pdb-sgrp">
+                        <h5>Usage in Work</h5>
+                        <button class="wt-pdb-srow"><span><i class="wt-cdot" style="background:#eab308"></i>Starred</span><em>6</em></button>
+                        <button class="wt-pdb-srow"><span><i class="wt-cdot" style="background:#ef4444"></i>Not in Use</span><em>4</em></button>
+                        <button class="wt-pdb-srow"><span><i class="wt-cdot" style="background:#22c55e"></i>In Use</span><em>11</em></button>
+                      </div>
+                      <div class="wt-pdb-storage">
+                        <h5>Storage</h5>
+                        <div class="wt-pdb-sbar"><i style="width:73%"></i></div>
+                        <p><b>73% used</b> - 2.2GB/3GB</p>
+                      </div>
+                    </aside>
+
+                    <!-- main -->
+                    <div class="wt-pdb-main">
+                      <div class="wt-pdb-head">
+                        <div class="wt-pdb-head-l">
+                          <div class="wt-pdb-bc">Database <span>›</span> <b>Personal DB</b></div>
+                          <h2>Personal Database</h2>
+                          <p>Private, AI-powered knowledge repository for key documents &amp; research</p>
+                        </div>
+                        <div class="wt-pdb-head-r">
+                          <span class="wt-pdb-user"><span class="wt-av">PJ</span><span class="wt-pdb-uinfo"><b>Prabhjot Jaswal</b><em>Advocate</em></span></span>
+                          <span class="wt-btn wt-btn-ghost wt-tiny"><svg width="13" height="13" viewBox="0 0 20 20" fill="none" stroke="#64748B"><path d="M14.5647 7.50922C14.5709 7.50918 14.5772 7.50918 14.5834 7.50918C16.6545 7.50918 18.3334 9.19117 18.3334 11.2661C18.3334 13.1998 16.8751 14.7923 15.0001 15M14.5647 7.50922C14.5771 7.37172 14.5834 7.23247 14.5834 7.09174C14.5834 4.55579 12.5314 2.5 10.0001 2.5C7.60278 2.5 5.63536 4.34389 5.43376 6.69327M14.5647 7.50922C14.4795 8.45633 14.1072 9.3205 13.5357 10.0138M8.33383 7.50918C7.63736 6.98495 6.7716 6.67431 5.83341 6.67431C5.69861 6.67431 5.5653 6.68073 5.43376 6.69327C3.32006 6.89478 1.66675 8.67825 1.66675 10.8486C1.66675 12.8681 3.09821 14.5527 5.00008 14.9394" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M10.0001 10.8335V17.5002M10.0001 10.8335C9.41658 10.8335 8.32636 12.4954 7.91675 12.9168M10.0001 10.8335C10.5836 10.8335 11.6738 12.4954 12.0834 12.9168" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Upload Document</span>
+                        </div>
+                      </div>
+                      <div class="wt-pdb-toolbar">
+                        <div class="wt-pdb-search"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="#94A3B8" stroke-width="1.8"/><path d="m20 20-3-3" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round"/></svg>Search documents by name, category, tag, content…</div>
+                        <span class="wt-pdb-tbtn"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M3 7a2 2 0 0 1 2-2h3.5l2 2H19a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z" stroke="#6b7280" stroke-width="1.6"/><path d="M12 11v4M10 13h4" stroke="#6b7280" stroke-width="1.6" stroke-linecap="round"/></svg>Add New Folder</span>
+                        <span class="wt-pdb-tbtn">Sort: Recently Updated <i>▾</i></span>
+                        <div class="wt-pdb-view"><i class="wt-pdb-vg"></i><i class="wt-pdb-vl is-on"></i></div>
+                      </div>
+                      <div class="wt-pdb-tbl">
+                        <div class="wt-pdb-th"><span class="wt-pdb-ck"></span><span>Documents</span><span>Type</span><span>Status</span><span>Tags</span><span>Type</span><span>Usage</span><span>Size/Count</span></div>
+                        <div class="wt-pdb-tbody">
+                          <div class="wt-pdb-row wt-row-new" data-row="new">
+                            <span class="wt-pdb-ck"></span>
+                            <span class="wt-pdb-name"><i class="wt-fi wt-fi-pdf">PDF</i>FIR_127_2024.pdf<em class="wt-queued">· Queued for reading…</em></span>
+                            <span><i class="wt-pdb-type wt-type-pdf">PDF</i></span>
+                            <span><b class="wt-stat2 wt-stat2-proc"><i></i>Processing</b></span>
+                            <span class="wt-pdb-tags"><i class="wt-tg">Murder</i></span>
+                            <span class="wt-pdb-dtype">FIR</span>
+                            <span class="wt-pdb-star is-on">★</span>
+                            <span class="wt-pdb-size">2.4 MB</span>
+                          </div>
+                          <div class="wt-pdb-row"><span class="wt-pdb-ck"></span><span class="wt-pdb-name"><i class="wt-fi wt-fi-folder">▮</i>State vs Ramesh Kumar</span><span><i class="wt-pdb-type wt-type-folder">Folder</i></span><span class="wt-pdb-dash">–</span><span class="wt-pdb-tags"><i class="wt-tg">Murder</i><i class="wt-tg-n">+1</i></span><span class="wt-pdb-dtype">FIR</span><span class="wt-pdb-star is-on">★</span><span class="wt-pdb-size">12 files</span></div>
+                          <div class="wt-pdb-row"><span class="wt-pdb-ck"></span><span class="wt-pdb-name"><i class="wt-fi wt-fi-pdf">PDF</i>Sessions_Order_15Mar.pdf</span><span><i class="wt-pdb-type wt-type-pdf">PDF</i></span><span><b class="wt-stat2 wt-stat2-ready"><i></i>Ready</b></span><span class="wt-pdb-tags"><i class="wt-tg">Order</i></span><span class="wt-pdb-dtype">Court Order</span><span class="wt-pdb-star is-on">★</span><span class="wt-pdb-size">1.2 MB</span></div>
+                          <div class="wt-pdb-row"><span class="wt-pdb-ck"></span><span class="wt-pdb-name"><i class="wt-fi wt-fi-pdf">PDF</i>Medical_Report.pdf</span><span><i class="wt-pdb-type wt-type-pdf">PDF</i></span><span><b class="wt-stat2 wt-stat2-attn"><i></i>Needs Attention</b></span><span class="wt-pdb-tags"><i class="wt-tg">Medical</i></span><span class="wt-pdb-dtype">Medical Report</span><span class="wt-pdb-star">★</span><span class="wt-pdb-size">2.3 MB</span></div>
+                          <div class="wt-pdb-row"><span class="wt-pdb-ck"></span><span class="wt-pdb-name"><i class="wt-fi wt-fi-doc">DOC</i>Witness_Statement.docx</span><span><i class="wt-pdb-type wt-type-doc">Docx</i></span><span><b class="wt-stat2 wt-stat2-proc"><i></i>Processing</b></span><span class="wt-pdb-tags"><i class="wt-tg">Witness</i></span><span class="wt-pdb-dtype">Affidavit</span><span class="wt-pdb-star is-on">★</span><span class="wt-pdb-size">0.8 MB</span></div>
+                          <div class="wt-pdb-row"><span class="wt-pdb-ck"></span><span class="wt-pdb-name"><i class="wt-fi wt-fi-xls">XLS</i>Bail_Precedents.xlsx</span><span><i class="wt-pdb-type wt-type-xls">Excel</i></span><span><b class="wt-stat2 wt-stat2-proc"><i></i>Processing</b></span><span class="wt-pdb-tags"><i class="wt-tg">Precedent</i></span><span class="wt-pdb-dtype">Reference</span><span class="wt-pdb-star is-on">★</span><span class="wt-pdb-size">1.1 MB</span></div>
+                          <div class="wt-pdb-row"><span class="wt-pdb-ck"></span><span class="wt-pdb-name"><i class="wt-fi wt-fi-pdf">PDF</i>ChargeSheet.pdf</span><span><i class="wt-pdb-type wt-type-pdf">PDF</i></span><span><b class="wt-stat2 wt-stat2-ready"><i></i>Ready</b></span><span class="wt-pdb-tags"><i class="wt-tg">Charge</i></span><span class="wt-pdb-dtype">FIR</span><span class="wt-pdb-star is-on">★</span><span class="wt-pdb-size">3.1 MB</span></div>
+                          <div class="wt-pdb-row"><span class="wt-pdb-ck"></span><span class="wt-pdb-name"><i class="wt-fi wt-fi-doc">DOC</i>Remand_Application.docx</span><span><i class="wt-pdb-type wt-type-doc">Docx</i></span><span><b class="wt-stat2 wt-stat2-proc"><i></i>Processing</b></span><span class="wt-pdb-tags"><i class="wt-tg">Remand</i></span><span class="wt-pdb-dtype">Affidavit</span><span class="wt-pdb-star">★</span><span class="wt-pdb-size">0.6 MB</span></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="wt-modal-scrim"></div>
+                  <div class="wt-modal wt-upload" role="dialog" aria-label="Upload document">
+                    <div class="wt-modal-head"><h4>Upload Document</h4><button class="wt-x" type="button" aria-label="Close">✕</button></div>
+                    <div class="wt-dz" data-cursor="dz">
+                      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 13v8"/><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/><path d="m8 17 4-4 4 4"/></svg>
+                      <p class="wt-dz-t">Drag and drop files here</p>
+                      <p class="wt-dz-or">or</p>
+                      <span class="wt-dz-btn">Browse Files</span>
+                    </div>
+                    <div class="wt-fmts"><i>PDF</i><i>DOCX</i><i>XLSX</i><i>JPG</i><i>PNG</i><span class="wt-fmts-max">Max 20 MB per file</span></div>
+                    <div class="wt-file"><span class="wt-file-ic"><i class="wt-fi wt-fi-pdf">PDF</i></span><span class="wt-file-meta"><b>FIR_127_2024.pdf</b><em class="wt-file-st">2.4 MB</em></span><span class="wt-x" aria-hidden="true">✕</span></div>
+                    <div class="wt-grid2">
+                      <label class="wt-fld"><span>DOCUMENT TYPE</span><div class="wt-sel">FIR<i>▾</i></div></label>
+                      <label class="wt-fld"><span>CATEGORY</span><div class="wt-sel">Source Evidence<i>▾</i></div></label>
+                    </div>
+                    <label class="wt-fld"><span>LINK TO MATTER</span><div class="wt-sel wt-sel-locked">State vs Ramesh Kumar<em>LOCKED</em></div></label>
+                    <label class="wt-extract" data-cursor="extract">
+                      <span class="wt-check" data-on="false" aria-hidden="true"></span>
+                      <span class="wt-extract-tx"><b>Extract Facts</b><em>AI extracts key legal facts from this document.</em></span>
+                      <span class="wt-extract-tip">These facts become this matter's verified memory →</span>
+                    </label>
+                    <div class="wt-modal-foot"><span class="wt-foot-note">1 file ready.</span><div class="wt-foot-act"><span class="wt-btn wt-btn-ghost">Cancel</span><span class="wt-btn wt-btn-primary" data-cursor="upload">Upload 1 File</span></div></div>
+                  </div>
+                </section>
+
+                <!-- ============ BEAT 2 — OCR + VERIFY ============ -->
+                <section class="wt-screen wt-s2" data-beat="2" aria-label="Read and verify it" hidden>
+                  <div class="wt-toast" id="wtOcrCue" aria-hidden="true"><i class="wt-toast-dot"></i><span class="wt-toast-tx">Page approved — entering knowledge base</span></div>
+                  <div class="wt-ocr-top">
+                    <div class="wt-ocr-pageno">Page 1 of 3</div>
+                    <div class="wt-seg"><span>‹</span><span>›</span></div>
+                    <div class="wt-script-badge"><span class="wt-sb-dot"></span>Hindi · Printed · <b>98%</b></div>
+                    <div class="wt-seg wt-seg-r"><span>−</span><em>100%</em><span>+</span></div>
+                  </div>
+                  <div class="wt-ocr-body">
+                    <div class="wt-ocr-rail">
+                      <div class="wt-thumb is-sel"><span>1</span><i class="wt-thumb-dot wt-dot-red"></i></div>
+                      <div class="wt-thumb"><span>2</span><i class="wt-thumb-dot wt-dot-red"></i></div>
+                      <div class="wt-thumb"><span>3</span></div>
+                    </div>
+                    <div class="wt-ocr-page">
+                      <div class="wt-scan-stack">
+                        <div class="wt-scan-ghost" aria-hidden="true"></div>
+                        <div class="wt-scanpage">
+                          <div class="wt-scan-stamp">शासन<br>मुहर</div>
+                          <div class="wt-scan-h">प्रथम सूचना रिपोर्ट · FIRST INFORMATION REPORT</div>
+                          <div class="wt-scan-sub">(पुलिस अधिनियम 1861 · धारा 154 दं.प्र.सं.)</div>
+                          <div class="wt-scan-l">थाना (P.S.): कोहेफ़िज़ा, भोपाल · जिला भोपाल</div>
+                          <div class="wt-scan-l wt-box" data-box="fir">FIR No. / प्रा.सू.रि. संख्या: <b>१२७/२०२४</b><span class="wt-conf-chip wt-conf-good" data-to="99">0%</span></div>
+                          <div class="wt-scan-l">धारा (Section): <b>302 भा.द.सं. (IPC)</b>, 34 IPC<span class="wt-conf-chip wt-conf-good" data-to="97">0%</span></div>
+                          <div class="wt-scan-l">अभियुक्त (Accused): रमेश कुमार, पुत्र मोहन कुमार</div>
+                          <div class="wt-scan-l wt-box wt-box-amber" data-box="arrest">
+                            गिरफ़्तारी दिनांक (Arrest): <b>१५-०३-२०२४</b><span class="wt-conf-chip wt-conf-amber" data-to="86">0%</span>
+                            <span class="wt-box-tip">Important</span>
+                          </div>
+                          <div class="wt-scan-l wt-faint2">शिकायतकर्ता (Complainant): सुरेश यादव</div>
+                          <div class="wt-scan-l wt-faint2">घटना स्थल: वार्ड 12, कोहेफ़िज़ा — दिनांक १४-०३-२०२४ रात्रि</div>
+                          <div class="wt-scan-hr" aria-hidden="true"></div>
+                          <div class="wt-scan-h2">संक्षिप्त विवरण · BRIEF FACTS</div>
+                          <p class="wt-scan-p wt-faint2">दिनांक १४-०३-२०२४ की रात्रि वार्ड 12, कोहेफ़िज़ा में घटित घटना की सूचना शिकायतकर्ता द्वारा थाने पर दी गई। तत्पश्चात प्रथम सूचना रिपोर्ट पंजीबद्ध की गई एवं अन्वेषण प्रारम्भ किया गया।</p>
+                          <p class="wt-scan-p wt-faint2">अन्वेषण अधिकारी द्वारा घटनास्थल का निरीक्षण कर साक्ष्य एकत्रित किए गए तथा अभियुक्त रमेश कुमार को विधि अनुसार स्वतंत्र साक्षियों की उपस्थिति में गिरफ़्तार किया गया।</p>
+                          <div class="wt-scan-sign"><span>अन्वेषण अधिकारी</span><span>SI राजीव कुमार · ब.सं. 4471</span></div>
+                          <div class="wt-scan-foot"><span>FIR_127_2024.pdf</span><span>पृष्ठ 1 / 3</span></div>
+                          <div class="wt-scanline" aria-hidden="true"></div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="wt-ocr-side">
+                      <div class="wt-iq-head"><span>Issue Queue</span><i>3 issues</i></div>
+                      <div class="wt-iq-filters"><b class="is-on">All (3)</b><b>Approved (0)</b><b>Deferred (0)</b></div>
+                      <div class="wt-iq-list">
+                        <div class="wt-issue is-open" data-issue="arrest">
+                          <div class="wt-issue-row"><i class="wt-dot wt-dot-amber"></i><span class="wt-issue-l"><b>Arrest date</b><em>Page 1</em></span><i class="wt-istat wt-istat-cor">Correcting</i></div>
+                          <div class="wt-issue-body">
+                            <div class="wt-fldlbl">RAW OCR OUTPUT</div>
+                            <div class="wt-raw">गिरफ़्तारी: १५-०३-२०२४</div>
+                            <div class="wt-fldlbl wt-fldlbl-ai">AI SUGGESTION ✦</div>
+                            <div class="wt-ai-sug">Arrest date — 15-03-2024 <i>Suggested</i></div>
+                            <div class="wt-fldlbl">YOUR CORRECTION</div>
+                            <div class="wt-corr"><span class="wt-corr-val"></span><i>Your edit</i></div>
+                            <span class="wt-btn wt-btn-amber wt-w100" data-cursor="approve-issue">Apply Correction &amp; Next →</span>
+                          </div>
+                        </div>
+                        <div class="wt-issue"><div class="wt-issue-row"><i class="wt-dot wt-dot-red"></i><span class="wt-issue-l"><b>FIR number</b><em>Page 1</em></span><i class="wt-istat">Unresolved</i></div></div>
+                        <div class="wt-issue"><div class="wt-issue-row"><i class="wt-dot wt-dot-amber"></i><span class="wt-issue-l"><b>Complainant name</b><em>Page 1</em></span><i class="wt-istat">Unresolved</i></div></div>
+                      </div>
+                      <div class="wt-iq-foot"><span class="wt-btn wt-btn-ghost wt-tiny">Retry OCR</span><span class="wt-btn wt-btn-amber wt-tiny">Approve Page</span></div>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- ============ BEAT 3 — MATTER OVERVIEW ============ -->
+                <section class="wt-screen wt-s3" data-beat="3" aria-label="It becomes a working matter" hidden>
+                  <div class="wt-toast" id="wtMoToast" aria-hidden="true"><i class="wt-toast-dot"></i><span class="wt-toast-tx">Creating matter…</span></div>
+                  <div class="wt-mo-head">
+                    <div class="wt-mo-head-l">
+                      <div class="wt-mo-titlerow"><button class="wt-back" aria-hidden="true">‹</button><h1>State vs Ramesh Kumar</h1>
+                        <div class="wt-mo-cards">
+                          <div class="wt-mo-card wt-mo-card-red" id="wtMoBlock" data-reveal><b><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><path d="M12 9v4"/><path d="M12 17h.01"/></svg>Blocking issue</b><span>1 critical doc missing</span><em>Click to resolve</em><span class="wt-mo-tip">Custody timeline needs verified arrest date</span></div>
+                          <div class="wt-mo-card" data-reveal><b class="wt-mo-ink"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M3 9h18M8 3v4M16 3v4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>Next Hearing</b><span>Thu, 18 June 2026</span><em>11:00 AM</em></div>
+                        </div>
+                        <div class="wt-mo-head-r">
+                          <span class="wt-btn wt-btn-primary wt-tiny"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>New Draft</span>
+                          <span class="wt-btn wt-btn-ghost wt-tiny"><svg width="13" height="13" viewBox="0 0 20 20" fill="none" stroke="#64748B"><path d="M14.5647 7.50922C14.5709 7.50918 14.5772 7.50918 14.5834 7.50918C16.6545 7.50918 18.3334 9.19117 18.3334 11.2661C18.3334 13.1998 16.8751 14.7923 15.0001 15M14.5647 7.50922C14.5771 7.37172 14.5834 7.23247 14.5834 7.09174C14.5834 4.55579 12.5314 2.5 10.0001 2.5C7.60278 2.5 5.63536 4.34389 5.43376 6.69327M14.5647 7.50922C14.4795 8.45633 14.1072 9.3205 13.5357 10.0138M8.33383 7.50918C7.63736 6.98495 6.7716 6.67431 5.83341 6.67431C5.69861 6.67431 5.5653 6.68073 5.43376 6.69327C3.32006 6.89478 1.66675 8.67825 1.66675 10.8486C1.66675 12.8681 3.09821 14.5527 5.00008 14.9394" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M10.0001 10.8335V17.5002M10.0001 10.8335C9.41658 10.8335 8.32636 12.4954 7.91675 12.9168M10.0001 10.8335C10.5836 10.8335 11.6738 12.4954 12.0834 12.9168" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Upload Document</span>
+                        </div>
+                      </div>
+                      <div class="wt-mo-meta"><span class="wt-mo-court">Sessions Court, Bhopal</span><span class="wtpill wtpill-active"><i></i>Active</span><span class="wtpill wtpill-indigo">Docs Collected</span><span class="wtpill wtpill-stage" id="wtMoMemBadge">✦ Fact Memory · 86</span></div>
+                      <div class="wt-tabs"><b class="is-on">Overview</b><b>Draft</b><b>Documents</b></div>
+                    </div>
+                  </div>
+                  <div class="wt-mo-body">
+                    <!-- left task sidebar -->
+                    <aside class="wt-mo-side">
+                      <div class="wt-pdb-sgrp">
+                        <h5>Task Status</h5>
+                        <button class="wt-pdb-srow"><span><i class="wt-cdot" style="background:#037CC2"></i>All Tasks</span><em>32</em></button>
+                        <button class="wt-pdb-srow"><span><i class="wt-cdot" style="background:#D96200"></i>Due Today</span><em>12</em></button>
+                        <button class="wt-pdb-srow"><span><i class="wt-cdot" style="background:#D00000"></i>Overdue</span><em>4</em></button>
+                        <button class="wt-pdb-srow"><span><i class="wt-cdot" style="background:#D4AF37"></i>Due This Week</span><em>5</em></button>
+                        <button class="wt-pdb-srow"><span><i class="wt-cdot" style="background:#3D3D3D"></i>Blocked</span><em>2</em></button>
+                      </div>
+                      <div class="wt-pdb-sdiv"></div>
+                      <div class="wt-pdb-sgrp">
+                        <h5>Priority</h5>
+                        <button class="wt-pdb-srow"><span><i class="wt-cdot wt-cdot-ring" style="--c:#E60000"></i>High</span><em>19</em></button>
+                        <button class="wt-pdb-srow"><span><i class="wt-cdot wt-cdot-ring" style="--c:#D9B300"></i>Medium</span><em>4</em></button>
+                        <button class="wt-pdb-srow"><span><i class="wt-cdot wt-cdot-ring" style="--c:#00B33C"></i>Low</span><em>2</em></button>
+                      </div>
+                      <div class="wt-pdb-storage">
+                        <h5>Storage</h5>
+                        <div class="wt-pdb-sbar"><i style="width:73%"></i></div>
+                        <p><b>73% used</b> - 2.2GB/3GB</p>
+                      </div>
+                    </aside>
+
+                    <!-- center -->
+                    <div class="wt-mo-center">
+                      <div class="wt-mo-tasks">
+                        <div class="wt-mo-tk-h"><span>Task Name</span><span>Priority</span><span>Linked Docs</span><span>Due Date</span></div>
+                        <div class="wt-mo-tk"><span class="wt-mo-tk-n"><span class="wt-ck-sm"></span>Review FIR and highlight inconsistencies <i class="wt-due2 wt-due2-today">Due Today</i></span><span><i class="wtp2 wtp2-l">Low</i></span><span class="wt-mo-tk-d">🔗 3 docs</span><span class="wt-mo-tk-due">18th June 2026</span></div>
+                        <div class="wt-mo-tk"><span class="wt-mo-tk-n"><span class="wt-ck-sm"></span>Draft anticipatory bail application <i class="wt-due2 wt-due2-today">Due Today</i></span><span><i class="wtp2 wtp2-h">High</i></span><span class="wt-mo-tk-d">🔗 5 docs</span><span class="wt-mo-tk-due">18th June 2026</span></div>
+                        <div class="wt-mo-tk"><span class="wt-mo-tk-n"><span class="wt-ck-sm"></span>Call client to confirm witness details <i class="wt-due2 wt-due2-soon">Due Tomorrow</i></span><span><i class="wtp2 wtp2-h">Critical</i></span><span class="wt-mo-tk-d">🔗 1 doc</span><span class="wt-mo-tk-due">19th June 2026</span></div>
+                        <div class="wt-mo-tk"><span class="wt-mo-tk-n"><span class="wt-ck-sm"></span>Prepare evidence index for court <i class="wt-due2 wt-due2-soon">Due Tomorrow</i></span><span><i class="wtp2 wtp2-m">Medium</i></span><span class="wt-mo-tk-d">🔗 4 docs</span><span class="wt-mo-tk-due">19th June 2026</span></div>
+                        <div class="wt-mo-tk"><span class="wt-mo-tk-n"><span class="wt-ck-sm"></span>Verify annexures for bail petition <i class="wt-due2 wt-due2-ok">Due 27 June</i></span><span><i class="wtp2 wtp2-m">Moderate</i></span><span class="wt-mo-tk-d">🔗 2 docs</span><span class="wt-mo-tk-due">27th June 2026</span></div>
+                        <div class="wt-mo-tk-add"><span class="wt-btn wt-btn-ghost wt-tiny">+ Add Task</span></div>
+                      </div>
+                      <div class="wt-mo-lower">
+                        <div class="wt-mo-lcol">
+                          <div class="wt-mo-lh">Linked Documents</div>
+                          <div class="wt-mo-lr" id="wtMoFirRow"><i class="wt-fi wt-fi-pdf">PDF</i><b>FIR_127_2024.pdf</b><span class="wt-mo-ls"><i class="wt-cdot" style="background:#22c55e"></i>Linked to active draft</span><i class="wt-stat2 wt-stat2-attn"><i></i>Needs Attention</i></div>
+                          <div class="wt-mo-lr"><i class="wt-fi wt-fi-pdf">PDF</i><b>Medical_Report.pdf</b><span class="wt-mo-ls"><i class="wt-cdot" style="background:#9ca3af"></i>Bail Draft v3.1</span><i class="wt-stat2 wt-stat2-proc"><i></i>Processing</i></div>
+                          <div class="wt-mo-lr"><i class="wt-fi wt-fi-doc">DOC</i><b>Witness_Statement.docx</b><span class="wt-mo-ls"><i class="wt-cdot wt-cdot-o"></i>Not linked to draft</span><i class="wt-stat2 wt-stat2-ready"><i></i>Ready</i></div>
+                          <div class="wt-mo-lr"><i class="wt-fi wt-fi-pdf">PDF</i><b>Sessions_Order.pdf</b><span class="wt-mo-ls"><i class="wt-cdot" style="background:#3b82f6"></i>2 Drafts</span><i class="wt-stat2 wt-stat2-proc"><i></i>Completed</i></div>
+                        </div>
+                        <div class="wt-mo-lcol">
+                          <div class="wt-mo-lh">OCR Issues</div>
+                          <div class="wt-mo-lr"><i class="wt-fi wt-fi-pdf">PDF</i><b>FIR_127_2024.pdf</b><i class="wt-oc wt-oc-red" data-count="34">34 issues</i></div>
+                          <div class="wt-mo-lr"><i class="wt-fi wt-fi-pdf">PDF</i><b>Medical_Report.pdf</b><i class="wt-oc wt-oc-amber" data-count="4">4 issues</i></div>
+                          <div class="wt-mo-lr"><i class="wt-fi wt-fi-doc">DOC</i><b>Witness_Statement.docx</b><i class="wt-oc wt-oc-red" data-count="54">54 issues</i></div>
+                          <div class="wt-mo-lr"><i class="wt-fi wt-fi-pdf">PDF</i><b>Sessions_Order.pdf</b><i class="wt-oc wt-oc-amber" data-count="27">27 issues</i></div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- right rail -->
+                    <aside class="wt-mo-right">
+                      <div class="wt-mo-rc">
+                        <h6>Active Draft</h6>
+                        <div class="wt-mo-rc-title"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 2h8l4 4v16H6z" stroke="#D96200" stroke-width="1.7" stroke-linejoin="round"/><path d="M14 2v4h4" stroke="#D96200" stroke-width="1.7"/></svg><b>Bail Application v3.1</b></div>
+                        <span class="wtpill wtpill-stage">In Progress</span>
+                        <ul class="wt-mo-rc-meta">
+                          <li><span>Linked Documents</span><b id="wtMoActiveLinked">4</b></li>
+                          <li><span>Last edited</span><b>2hr ago</b></li>
+                          <li class="wt-mo-rc-comp"><span>Completion</span><b><svg class="wt-ring" width="22" height="22" viewBox="0 0 36 36" aria-hidden="true"><circle class="wt-ring-track" cx="18" cy="18" r="15.9155" stroke-width="3.4"></circle><circle class="wt-ring-fill" id="wtMoRing" cx="18" cy="18" r="15.9155" stroke-width="3.4" stroke-dasharray="100" stroke-dashoffset="100"></circle></svg><em id="wtMoComp">75%</em></b></li>
+                        </ul>
+                        <span class="wt-btn wt-btn-primary wt-tiny wt-w100">Resume Drafting</span>
+                      </div>
+                      <div class="wt-mo-rc">
+                        <h6>Next Hearing</h6>
+                        <div class="wt-mo-rc-title"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><rect x="3" y="5" width="18" height="16" rx="2" stroke="#0F172A" stroke-width="1.7"/><path d="M3 9h18M8 3v4M16 3v4" stroke="#0F172A" stroke-width="1.7" stroke-linecap="round"/></svg><b>18 Jun 2026</b></div>
+                        <div class="wt-mo-rc-sub">11:00 AM · Judge Name</div>
+                        <div class="wt-mo-rc-loc"><svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11Z" stroke="#475467" stroke-width="1.7"/><circle cx="12" cy="10" r="2.4" stroke="#475467" stroke-width="1.7"/></svg>Sessions Court, Bhopal</div>
+                      </div>
+                      <div class="wt-mo-rc">
+                        <h6>Matter Metrics</h6>
+                        <ul class="wt-mo-rc-meta">
+                          <li><span>Linked Documents</span><b id="wtMoMxDocs">8</b></li>
+                          <li><span>Needs Attention</span><b id="wtMoMxAttn">5</b></li>
+                          <li><span>Open Tasks</span><b id="wtMoMxTasks">67%</b></li>
+                        </ul>
+                      </div>
+                    </aside>
+                  </div>
+                </section>
+
+                <!-- ============ BEAT 4 — MEMORY REVIEW ============ -->
+                <section class="wt-screen wt-s4" data-beat="4" aria-label="Facts become verified memory" hidden>
+                  <div class="wt-mr2-head">
+                    <div class="wt-mr2-head-top">
+                      <h1>State vs Ramesh Kumar</h1>
+                      <div class="wt-mr2-head-r">
+                        <span class="wt-mr2-ico" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M6 9a6 6 0 1 1 12 0c0 5 2 6 2 6H4s2-1 2-6Z" stroke="#475467" stroke-width="1.7" stroke-linejoin="round"/><path d="M10 19a2 2 0 0 0 4 0" stroke="#475467" stroke-width="1.7"/></svg></span>
+                        <span class="wt-mr2-ico" aria-hidden="true"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#475467" stroke-width="1.7"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.7.3-.9.7-.9 1.4M12 16.5h.01" stroke="#475467" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+                        <span class="wt-pdb-user"><span class="wt-av">PJ</span><span class="wt-pdb-uinfo"><b>Prabhjot Jaswal</b><em>Advocate</em></span></span>
+                        <span class="wt-btn wt-btn-primary wt-tiny"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>New Query</span>
+                        <span class="wt-btn wt-btn-ghost wt-tiny"><svg width="13" height="13" viewBox="0 0 20 20" fill="none" stroke="#64748B"><path d="M14.5647 7.50922C14.5709 7.50918 14.5772 7.50918 14.5834 7.50918C16.6545 7.50918 18.3334 9.19117 18.3334 11.2661C18.3334 13.1998 16.8751 14.7923 15.0001 15M14.5647 7.50922C14.5771 7.37172 14.5834 7.23247 14.5834 7.09174C14.5834 4.55579 12.5314 2.5 10.0001 2.5C7.60278 2.5 5.63536 4.34389 5.43376 6.69327M14.5647 7.50922C14.4795 8.45633 14.1072 9.3205 13.5357 10.0138M8.33383 7.50918C7.63736 6.98495 6.7716 6.67431 5.83341 6.67431C5.69861 6.67431 5.5653 6.68073 5.43376 6.69327C3.32006 6.89478 1.66675 8.67825 1.66675 10.8486C1.66675 12.8681 3.09821 14.5527 5.00008 14.9394" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M10.0001 10.8335V17.5002M10.0001 10.8335C9.41658 10.8335 8.32636 12.4954 7.91675 12.9168M10.0001 10.8335C10.5836 10.8335 11.6738 12.4954 12.0834 12.9168" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>Upload Document</span>
+                      </div>
+                    </div>
+                    <div class="wt-mo-meta"><span class="wt-mo-court">Sessions Court, Bhopal</span><span class="wtpill wtpill-active"><i></i>Active</span><span class="wtpill wtpill-indigo">Docs Collected</span></div>
+                    <div class="wt-tabs"><b>Overview</b><b>Draft</b><b>Documents</b><b class="is-on">Memory Review</b></div>
+                  </div>
+
+                  <div class="wt-mr2-kpis">
+                    <div class="wt-mr2-kpi"><span>TOTAL FACTS</span><b id="wtKpiTotal">86</b><em>Across All sources</em></div>
+                    <div class="wt-mr2-kpi"><span>NEEDS REVIEW</span><b class="wt-amber" id="wtKpiNeeds">12</b><em>Low Confidence</em></div>
+                    <div class="wt-mr2-kpi"><span>CONFLICTS</span><b class="wt-red" id="wtKpiConflicts">3</b><em>Different Values found</em></div>
+                    <div class="wt-mr2-kpi"><span>LINKED SOURCES</span><b id="wtKpiSources">9</b><em>Documents contributing facts</em></div>
+                  </div>
+
+                  <div class="wt-mr2-toolbar">
+                    <div class="wt-mr2-seg"><b>Table</b><b class="is-on">Timeline</b></div>
+                    <div class="wt-mr2-search"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="#94A3B8" stroke-width="1.8"/><path d="m20 20-3-3" stroke="#94A3B8" stroke-width="1.8" stroke-linecap="round"/></svg>Search facts…</div>
+                    <span class="wt-mr2-sel">All Sources <i>▾</i></span>
+                    <span class="wt-mr2-sel">All Statuses <i>▾</i></span>
+                  </div>
+
+                  <div class="wt-mr2-body">
+                    <!-- left: timeline -->
+                    <div class="wt-mr2-tl">
+                      <div class="wt-mr2-tl-h"><b>Timeline</b><div class="wt-mr2-tlf"><i class="is-v">Verified</i><i class="is-a">Needs Check</i><i class="is-c">Conflicts</i><i>Missing Dates</i></div></div>
+                      <div class="wt-mr2-tl-list">
+                        <div class="wt-tl2"><div class="wt-tl2-date"><b>14 Mar 2024</b><em>10:15 PM</em></div><i class="wt-tl2-dot wt-dot-green wt-dot-check"></i><div class="wt-tl2-c"><b>FIR Registered</b><em>FIR No. 127/2024 registered at PS Kohefiza.</em></div></div>
+                        <div class="wt-tl2 is-sel"><div class="wt-tl2-date"><b>15 Mar 2024</b><em>06:40 PM</em></div><i class="wt-tl2-dot wt-dot-amber" id="wtTlDot"></i><div class="wt-tl2-c"><b>Accused Arrested</b><em>Ramesh Kumar arrested by SI Rajeev Kumar at his residence.</em></div></div>
+                        <div class="wt-tl2"><div class="wt-tl2-date"><b>16 Mar 2024</b><em>11:30 AM</em></div><i class="wt-tl2-dot wt-dot-green wt-dot-check"></i><div class="wt-tl2-c"><b>Produced before Magistrate</b><em>Within 24 hrs per §57 CrPC.</em></div></div>
+                        <div class="wt-tl2"><div class="wt-tl2-date"><b>22 Mar 2024</b><em>10:15 AM</em></div><i class="wt-tl2-dot wt-dot-amber"></i><div class="wt-tl2-c"><b>Charge Sheet Filed</b><em>Filed before Sessions Court, Bhopal.</em></div></div>
+                        <div class="wt-tl2" id="wtTlConflict"><div class="wt-tl2-date"><b>28 Mar 2024</b><em>11:30 AM</em></div><i class="wt-tl2-dot wt-dot-red"></i><div class="wt-tl2-c"><b>Witness Statement Recorded</b><em>Statement of PW-1 recorded u/s 161 CrPC.</em><i class="wt-tl2-flag">⚠ Conflict detected</i></div></div>
+                      </div>
+                    </div>
+
+                    <!-- center: fact verification -->
+                    <div class="wt-mr2-center">
+                      <!-- step 1: extraction triggered by linkage (§3 Beat 4) -->
+                      <div class="wt-extract-ov" id="wtExtract" aria-hidden="true">
+                        <div class="wt-thinking"><span class="wt-ai-av"><img src="Assets/LawVrikshLOGO.png" alt=""/></span><span class="wt-thinking-label"><b>Extracting facts</b> from FIR_127_2024.pdf — triggered by linkage</span><span class="wt-thinking-dots"><i></i><i></i><i></i></span></div>
+                      </div>
+                      <div class="wt-mr2-cnav"><b>Fact Verification</b><span>3 of 38 <i>‹</i><i>›</i></span></div>
+                      <!-- step 2: facts stream in, confidence chips count up -->
+                      <div class="wt-efacts" id="wtFactList" aria-hidden="true">
+                        <i class="wt-efact"><b>Accused</b><span class="wt-efact-c" data-to="98">0.00</span></i>
+                        <i class="wt-efact"><b>Section</b><span class="wt-efact-c" data-to="95">0.00</span></i>
+                        <i class="wt-efact"><b>FIR No</b><span class="wt-efact-c" data-to="92">0.00</span></i>
+                        <i class="wt-efact wt-efact-amber"><b>Arrest</b><span class="wt-efact-c" data-to="74">0.00</span></i>
+                      </div>
+                      <div class="wt-fv2" id="wtFactCard">
+                        <div class="wt-fv2-tag"><svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M6 2h8l4 4v16H6z" stroke="#B45309" stroke-width="1.7" stroke-linejoin="round"/></svg>Fact</div>
+                        <div class="wt-fv2-stmt">The accused was <b>arrested on <span class="wt-thread">15 March 2024</span></b>.</div>
+                        <div class="wt-fv2-chips">
+                          <i class="wt-mchip2">Type: <b>Event</b></i>
+                          <i class="wt-mchip2">Issue: <b>Arrest / Bail</b></i>
+                          <i class="wt-mchip2">Confidence: <b class="wt-good">High</b></i>
+                          <i class="wt-mchip2" id="wtStatusChip">Status: <b class="wt-warn">Needs Check</b></i>
+                        </div>
+                        <div class="wt-fv2-found">Found in: <b>FIR + Charge Sheet</b></div>
+                      </div>
+                      <div class="wt-fv2-snips">
+                        <div class="wt-snip2"><div class="wt-snip2-h"><span><i class="wt-fi wt-fi-pdf">PDF</i>FIR_127_2024.pdf</span><em>p.1, ¶7</em></div><p>“…On <mark>15.03.2024</mark> the accused Ramesh Kumar was apprehended near his residence in Ward 12, Kohefiza, and formally arrested before witnesses.”</p></div>
+                        <div class="wt-snip2"><div class="wt-snip2-h"><span><i class="wt-fi wt-fi-pdf">PDF</i>ChargeSheet.pdf</span><em>p.15, ¶22</em></div><p>“…apprehended on <mark>15.03.2024</mark> near Ward 12, Kohefiza; arrest formally recorded in presence of independent witnesses.”</p></div>
+                        <div class="wt-corrob" id="wtCorrob" aria-hidden="true"><span>⇄ Corroborated · 15.03.2024 matches across 2 sources</span></div>
+                      </div>
+                      <div class="wt-fv2-acts">
+                        <span class="wt-btn wt-btn-green wt-fv-approve" data-cursor="fact-approve"><svg width="11" height="11" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Approve</span>
+                        <span class="wt-btn wt-btn-ghost wt-tiny">✎ Edit</span>
+                        <span class="wt-btn wt-btn-ghost wt-tiny">🚩 Disputed</span>
+                        <span class="wt-btn wt-btn-ghost wt-tiny">✗ Reject</span>
+                      </div>
+                      <div class="wt-fv2-impact"><span><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="#15803D" stroke-width="1.7"/><circle cx="12" cy="12" r="3" fill="#15803D"/></svg><b>Impact</b> This fact is used in Chronology</span><a>View usages (3) →</a></div>
+                    </div>
+
+                    <!-- right: trust panel -->
+                    <div class="wt-tp">
+                      <div class="wt-tp-h">TRUST PANEL</div>
+                      <div class="wt-tp-sub">Confidence Reason</div>
+                      <ul class="wt-tp-list">
+                        <li><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Source quality: <b>Primary (FIR) + Secondary</b></span></li>
+                        <li><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Corroboration: <b>Consistent across 2 sources</b></span></li>
+                        <li><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Extraction certainty: <b>High (explicit date)</b></span></li>
+                        <li id="wtValidation"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M5 12.5l4.5 4.5L19 7" stroke="#16A34A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Validation status: <b class="wt-warn">Not yet verified by you</b></span></li>
+                      </ul>
+                      <div class="wt-tp-sub">Query Trace</div>
+                      <ul class="wt-tp-trace">
+                        <li><span>❝ Used in chronology</span><b>2 places</b></li>
+                        <li><span>ⓘ Cited in recall answer</span><b>1 place</b></li>
+                        <li><span>✎ Pending for final draft</span><b>1 draft</b></li>
+                      </ul>
+                      <div class="wt-tp-sub">Quick Actions</div>
+                      <span class="wt-tp-qa">🔗 Link More Source</span>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- ============ BEAT 5 — ASK ============ -->
+                <section class="wt-screen wt-s6" data-beat="5" aria-label="Ask, get a cited answer" hidden>
+                  <div class="wt-ask">
+                    <div class="wt-ask-chat">
+                      <div class="wt-ask-convo">
+                        <div class="wt-ask-scope"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h.01M3 18h.01M3 6h.01M8 6h13M8 12h13M8 18h13"/></svg>This matter · <strong>State vs Ramesh Kumar</strong><i>▾</i></div>
+                        <div class="wt-ask-ctx" id="wtAskCtx" aria-hidden="true">@context · <b>Arrest date</b> <i class="wt-thread">15-03-2024</i></div>
+                        <div class="wt-ask-u"><div class="wt-ask-ub">Was Ramesh Kumar's arrest within the statutory custody limit?</div><span class="wt-av">PJ</span></div>
+                        <div class="wt-ask-thinking"><span class="wt-ai-av"><img src="Assets/LawVrikshLOGO.png" alt=""/></span><i></i><i></i><i></i><span class="wt-ask-tlabel">Traversing fact graph…</span></div>
+                        <div class="wt-ask-a">
+                          <span class="wt-ai-av"><img src="Assets/LawVrikshLOGO.png" alt=""/></span>
+                          <div class="wt-ask-ab">
+                            <p class="wt-ln">On the record, the arrest and remand timeline runs as follows:</p>
+                            <ol class="wt-ask-ol">
+                              <li class="wt-ln"><b>Arrested on 15 Mar 2024</b> at Ward 12, Kohefiza — recorded in the FIR. <button class="wt-cite wt-cite-doc" data-cursor="ask-cite">FIR p.1</button></li>
+                              <li class="wt-ln"><b>Produced before the Magistrate on 16 Mar 2024</b>, within 24 hours of arrest. <button class="wt-cite wt-cite-doc">Order p.1</button></li>
+                              <li class="wt-ln"><b>Judicial remand extended on 22 Mar 2024</b> on filing of the charge sheet. <button class="wt-cite wt-cite-doc">Order p.3</button></li>
+                            </ol>
+                            <p class="wt-ln">Under <b>§57 CrPC</b>, read with <b>Article 22(2)</b> of the Constitution, an arrested person must be produced before the nearest Magistrate within 24 hours, excluding journey time. On these facts, production fell inside that window.</p>
+                            <p class="wt-ln" id="wtRefusal">So production was within the statutory 24-hour limit. <b>Whether continued remand was justified</b> turns on facts the record does not settle — that remains your judgement to make.</p>
+                            <div class="wt-ask-src wt-ln"><span>Sources (2)</span><button class="wt-cite">1 · FIR_127_2024.pdf</button><button class="wt-cite">2 · Sessions_Order_15Mar.pdf</button></div>
+                            <p class="wt-ask-trust wt-ln">🛡 Prepared for review — verify before relying.</p>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- follow-up chat box (styling from Frontend-Migration ChatInputBox) -->
+                      <div class="wt-ask-box">
+                        <div class="wt-ask-box-ta">Ask a follow-up about this matter…</div>
+                        <div class="wt-ask-box-bar">
+                          <button class="wt-ask-box-btn" aria-label="Add context"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></button>
+                          <div class="wt-ask-box-r">
+                            <button class="wt-ask-box-btn" aria-label="Voice"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg></button>
+                            <button class="wt-ask-box-send" aria-label="Send"><svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg></button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="wt-ask-src-panel">
+                      <div class="wt-asp-head"><div class="wt-asp-tabs"><b class="is-on">Document</b><b>Citation Map</b></div><span class="wt-asp-title">FIR_127_2024.pdf</span></div>
+                      <div class="wt-asp-page" data-empty="true">
+                        <div class="wt-asp-empty">Click a source to open the cited passage.</div>
+                        <div class="wt-asp-stack">
+                          <div class="wt-asp-ghost" aria-hidden="true"></div>
+                          <div class="wt-asp-doc wt-a4">
+                            <div class="wt-a4-stamp" aria-hidden="true">शासन<br>मुहर</div>
+                            <div class="wt-scan-h">प्रथम सूचना रिपोर्ट · FIRST INFORMATION REPORT</div>
+                            <div class="wt-scan-l">थाना (P.S.): कोहेफ़िज़ा, भोपाल · जिला भोपाल</div>
+                            <div class="wt-scan-l">FIR No. / प्रा.सू.रि. संख्या: <b>१२७/२०२४</b></div>
+                            <div class="wt-scan-l">धारा (Section): <b>302 भा.द.सं. (IPC)</b>, 34 IPC</div>
+                            <div class="wt-scan-l">अभियुक्त (Accused): रमेश कुमार, पुत्र मोहन कुमार</div>
+                            <div class="wt-pl-hl">गिरफ़्तारी दिनांक (Arrest): <b>15-03-2024</b> — accused Ramesh Kumar apprehended near Ward 12, Kohefiza, and formally arrested before witnesses.</div>
+                            <div class="wt-scan-l">शिकायतकर्ता (Complainant): सुरेश यादव</div>
+                            <div class="wt-scan-l wt-faint2">घटना स्थल: वार्ड 12, कोहेफ़िज़ा — दिनांक १४-०३-२०२४ रात्रि</div>
+                            <p class="wt-a4-para wt-faint2">उपरोक्त प्रथम सूचना रिपोर्ट थाना कोहेफ़िज़ा में पंजीकृत की गई। अन्वेषण अधिकारी द्वारा घटनास्थल का निरीक्षण कर साक्ष्य एकत्रित किए गए तथा अभियुक्त को विधि अनुसार गिरफ़्तार किया गया।</p>
+                            <p class="wt-a4-para wt-faint2">समस्त कार्यवाही स्वतंत्र साक्षियों की उपस्थिति में सम्पन्न की गई एवं गिरफ़्तारी पंचनामा तैयार किया गया।</p>
+                            <div class="wt-a4-foot"><span>FIR_127_2024.pdf</span><span>Page 1 of 3</span></div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- ============ BEAT 6 — DRAFT (Editor) ============ -->
+                <section class="wt-screen wt-s7" data-beat="6" aria-label="Generate a source-linked draft" hidden>
+                  <div class="wt-toast" id="wtDraftDone" aria-hidden="true"><i class="wt-toast-dot"></i><span class="wt-toast-tx">Draft ready for review · built on verified facts</span></div>
+                  <div class="wt-ed">
+                    <!-- breadcrumb / actions -->
+                    <div class="wt-ed-top">
+                      <div class="wt-ed-bc">Home <span>›</span> Briefs <span>›</span> Criminal Case <span>›</span> <b>Draft: Regular Bail Application</b></div>
+                      <div class="wt-ed-acts">
+                        <span class="wt-ed-abtn"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z" stroke="#475467" stroke-width="1.7"/><circle cx="12" cy="12" r="2.6" stroke="#475467" stroke-width="1.7"/></svg>Preview</span>
+                        <span class="wt-ed-abtn is-hl"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#D96200" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/><rect width="20" height="14" x="2" y="6" rx="2"/></svg>Hearing Prep</span>
+                        <span class="wt-ed-abtn"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2" stroke="#475467" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>Export</span>
+                        <span class="wt-ed-abtn"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 9V3h12v6M6 18H4v-5a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v5h-2M8 14h8v7H8z" stroke="#475467" stroke-width="1.7" stroke-linejoin="round"/></svg>Print</span>
+                        <span class="wt-ed-abtn wt-ed-more">⋯</span>
+                      </div>
+                    </div>
+                    <!-- editor toolbar -->
+                    <div class="wt-ed-toolbar">
+                      <span class="wt-ed-tb wt-ed-tb-sel">Heading 1 <i>▾</i></span>
+                      <span class="wt-ed-div"></span>
+                      <span class="wt-ed-tb">T Font <i>▾</i></span>
+                      <span class="wt-ed-fs"><i>−</i><em>16</em><i>+</i></span>
+                      <span class="wt-ed-tb wt-ed-tb-ic">⋮</span>
+                      <span class="wt-ed-div"></span>
+                      <span class="wt-ed-feat wt-feat-blue"><svg width="13" height="13" viewBox="0 0 21 22" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M11.832 18.357V19.3346H12.8099C13.1509 19.3346 13.3215 19.3346 13.4749 19.2711C13.6283 19.2076 13.7489 19.087 13.9901 18.8458L18.0098 14.8258C18.2374 14.5983 18.3511 14.4846 18.4119 14.3619C18.5276 14.1284 18.5276 13.8543 18.4119 13.6208C18.3511 13.4981 18.2374 13.3843 18.0098 13.1568C17.7823 12.9293 17.6685 12.8156 17.5458 12.7547C17.3123 12.6391 17.0381 12.6391 16.8046 12.7547C16.6819 12.8156 16.5681 12.9293 16.3406 13.1568L12.3209 17.1768C12.0797 17.418 11.9591 17.5386 11.8955 17.6919C11.832 17.8453 11.832 18.0158 11.832 18.357Z"/><path d="M16.8333 10.168C16.8333 10.168 16.8333 8.86014 16.7065 8.55385C16.5796 8.24757 16.3388 8.00671 15.857 7.52499L11.9099 3.57787C11.4942 3.16214 11.2863 2.95426 11.0288 2.83109C10.9752 2.80547 10.9203 2.78274 10.8643 2.76298C10.5951 2.66797 10.3012 2.66797 9.71317 2.66797C7.00902 2.66797 5.65692 2.66797 4.74111 3.40636C4.55609 3.55554 4.38757 3.72406 4.23839 3.90908C3.5 4.82489 3.5 6.17699 3.5 8.88117V12.668C3.5 15.8106 3.5 17.3821 4.47631 18.3583C5.36222 19.2442 6.73808 19.3263 9.33333 19.3339M11 3.08464V3.5013C11 5.85833 11 7.03684 11.7323 7.76907C12.4645 8.5013 13.643 8.5013 16 8.5013H16.4167"/></svg>Quick Fill</span>
+                      <span class="wt-ed-feat wt-feat-magic" data-cursor="magic-fill"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M10 7L9.48415 8.39405C8.80774 10.222 8.46953 11.136 7.80278 11.8028C7.13603 12.4695 6.22204 12.8077 4.39405 13.4842L3 14L4.39405 14.5158C6.22204 15.1923 7.13603 15.5305 7.80278 16.1972C8.46953 16.864 8.80774 17.778 9.48415 19.6059L10 21L10.5158 19.6059C11.1923 17.778 11.5305 16.864 12.1972 16.1972C12.864 15.5305 13.778 15.1923 15.6059 14.5158L17 14L15.6059 13.4842C13.778 12.8077 12.864 12.4695 12.1972 11.8028C11.5305 11.136 11.1923 10.222 10.5158 8.39405L10 7Z" stroke="url(#wtMagicG0)" stroke-width="1.5" stroke-linejoin="round"/><path d="M18 3L17.7789 3.59745C17.489 4.38087 17.3441 4.77259 17.0583 5.05833C16.7726 5.34408 16.3809 5.48903 15.5975 5.77892L15 6L15.5975 6.22108C16.3809 6.51097 16.7726 6.65592 17.0583 6.94167C17.3441 7.22741 17.489 7.61913 17.7789 8.40255L18 9L18.2211 8.40255C18.511 7.61913 18.6559 7.22741 18.9417 6.94166C19.2274 6.65592 19.6191 6.51097 20.4025 6.22108L21 6L20.4025 5.77892C19.6191 5.48903 19.2274 5.34408 18.9417 5.05833C18.6559 4.77259 18.511 4.38087 18.2211 3.59745L18 3Z" stroke="url(#wtMagicG1)" stroke-width="1.5" stroke-linejoin="round"/><defs><linearGradient id="wtMagicG0" x1="3" y1="14" x2="17" y2="14" gradientUnits="userSpaceOnUse"><stop stop-color="#D96200"/><stop offset="1" stop-color="#C358E4"/></linearGradient><linearGradient id="wtMagicG1" x1="15" y1="6" x2="21" y2="6" gradientUnits="userSpaceOnUse"><stop stop-color="#D96200"/><stop offset="1" stop-color="#C358E4"/></linearGradient></defs></svg>Magic Fill</span>
+                      <span class="wt-ed-feat wt-feat-cite"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/></svg>Cite</span>
+                      <span class="wt-ed-feat wt-feat-tr"><svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M1.33334 3.33333H6.00001M6.00001 3.33333H9.00001M6.00001 3.33333V2M10.6667 3.33333H9.00001M9.00001 3.33333C8.45334 5.15667 7.30734 6.88 6.00001 8.39533M6.00001 8.39533C4.91734 9.64933 3.72334 10.7607 2.66668 11.6667M6.00001 8.39533C5.33334 7.66667 4.26668 6.2 4.00001 5.66667M6.00001 8.39533L8.00001 10.3333M9.00001 14L9.76201 12M9.76201 12L11.6667 7L13.5713 12M9.76201 12H13.5713M14.3333 14L13.5713 12"/></svg>Translate</span>
+                    </div>
+                    <!-- ruler -->
+                    <div class="wt-ed-ruler"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                    <!-- body: rail + doc + assist -->
+                    <div class="wt-ed-body">
+                      <div class="wt-ed-rail">
+                        <span class="wt-ed-rail-i"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 12H3"/><path d="M17 18H3"/><path d="M21 6H3"/></svg></span>
+                        <span class="wt-ed-rail-i"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h.01M3 18h.01M3 6h.01M8 6h13M8 12h13M8 18h13"/></svg></span>
+                        <span class="wt-ed-rail-i"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17H7A5 5 0 0 1 7 7h2"/><path d="M15 7h2a5 5 0 1 1 0 10h-2"/><line x1="8" x2="16" y1="12" y2="12"/></svg></span>
+                      </div>
+                      <div class="wt-ed-doc" id="wtDraftDoc">
+                        <div class="wt-gen" id="wtGen" aria-hidden="true">
+                          <div class="wt-thinking"><span class="wt-ai-av"><img src="Assets/LawVrikshLOGO.png" alt=""/></span><span class="wt-thinking-label"><b>Generating</b> from 14 verified facts…</span><span class="wt-thinking-dots"><i></i><i></i><i></i></span></div>
+                          <div class="wt-gen-pills"><i class="wt-gen-pill">Template · Regular Bail (s.439)</i><i class="wt-gen-pill">Language · English</i></div>
+                          <div class="wt-progress"><i id="wtGenBar"></i></div>
+                        </div>
+                        <h3 class="wt-doc-h" id="wtDocTitle">IN THE COURT OF THE HON'BLE SESSIONS JUDGE AT BHOPAL, MADHYA PRADESH</h3>
+                        <h4 class="wt-doc-h2">CRIMINAL MISC. APPLICATION NO. ______ OF 2024</h4>
+                        <p class="wt-doc-c"><b>IN THE MATTER OF:</b></p>
+                        <p class="wt-doc-l"><span class="wt-var wt-var-red"><span class="wt-ph">{{Your_Name}}</span><span class="wt-ph-v">Ramesh Kumar</span><i class="wt-src">✓ fact</i></span>,</p>
+                        <p class="wt-doc-l">Son of <span class="wt-var wt-var-green"><span class="wt-ph">{{father_name}}</span><span class="wt-ph-v">Mohan Kumar</span><i class="wt-src">✓ fact</i></span>,</p>
+                        <p class="wt-doc-l">Resident of <span class="wt-var wt-var-orange"><span class="wt-ph">{{permanent_address}}</span><span class="wt-ph-v">Ward 12, Kohefiza</span><i class="wt-src">✓ fact</i></span>, Bhopal, M.P.</p>
+                        <p class="wt-doc-l">Currently in Judicial Custody at Central Jail, Bhopal.</p>
+                        <p class="wt-doc-r">… APPLICANT / ACCUSED</p>
+                        <p class="wt-doc-c"><b>VERSUS</b></p>
+                        <p class="wt-doc-l"><b>State of Madhya Pradesh,</b></p>
+                        <p class="wt-doc-l">Through SHO, Police Station <span class="wt-var wt-var-orange"><span class="wt-ph">{{police_station_name}}</span><span class="wt-ph-v">Kohefiza</span><i class="wt-src">✓ fact</i></span>, Bhopal.</p>
+                        <p class="wt-doc-r">… RESPONDENT</p>
+                        <p class="wt-doc-l"><b>FIR NO:</b> <span class="wt-var wt-var-red"><span class="wt-ph">{{fir_number}}</span><span class="wt-ph-v">127</span><i class="wt-src">✓ fact</i></span> OF 2024</p>
+                        <p class="wt-doc-l"><b>UNDER SECTIONS:</b> SECTION 302 READ WITH 34 OF THE INDIAN PENAL CODE, 1860.</p>
+                        <h3 class="wt-doc-h wt-doc-h-sm" id="wtDocApp">APPLICATION FOR GRANT OF REGULAR BAIL UNDER SECTION 439 OF THE CODE OF CRIMINAL PROCEDURE, 1973</h3>
+                        <p class="wt-doc-l" id="wtDraftClaim">That the accused was arrested on <span class="wt-thread">15.03.2024</span> and produced before the Magistrate within 24 hours, per record. <span class="wt-srcclaim" data-cursor="draft-claim">FIR p.1<span class="wt-srcclaim-tip">FIR_127_2024.pdf · p.1, ¶7</span></span></p>
+                        <p class="wt-doc-l wt-magic" id="wtMagic"><span class="wt-magic-tag">AI · unverified</span><span class="wt-magic-tx"></span></p>
+                      </div>
+                      <aside class="wt-ed-assist">
+                        <div class="wt-as-tabs"><b class="is-on">Assist</b><b>Checks</b><b>Comments</b><b>Sources</b></div>
+                        <div class="wt-as-scroll">
+                          <div class="wt-as-h"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="m12 3 2 5 5 2-5 2-2 5-2-5-5-2 5-2 2-5Z" fill="#D96200"/></svg>Assistance</div>
+                          <div class="wt-an" id="wtAnalysis">
+                            <div class="wt-an-h">Analysis</div>
+                            <div class="wt-an-f wt-an-red"><i></i><span>§302 IPC → §103 BNS</span></div>
+                            <div class="wt-an-f wt-an-amber"><i></i><span>Logic gap — custody duration</span></div>
+                            <div class="wt-an-f wt-an-green"><i></i><span>§57 CrPC compliant &amp; sourced</span></div>
+                          </div>
+                          <div class="wt-as-chips">
+                            <i class="wt-as-c wt-as-c-o">Strengthen Arguments</i>
+                            <i class="wt-as-c wt-as-c-a">Add Law Case</i>
+                            <i class="wt-as-c wt-as-c-g">Rewrite Paragraph</i>
+                            <i class="wt-as-c">Improve Prayer</i>
+                          </div>
+                          <div class="wt-as-input">
+                            <span class="wt-as-ph">Ask, search, or make anything…</span>
+                            <div class="wt-as-input-b"><span class="wt-as-addctx">@ Add context</span><span class="wt-as-send">↑</span></div>
+                          </div>
+                          <div class="wt-as-sg-h"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.2 1 2.5h6c0-1.3.3-1.8 1-2.5A6 6 0 0 0 12 3Z" stroke="#475467" stroke-width="1.6" stroke-linejoin="round"/></svg>Suggestions</div>
+                          <div class="wt-as-sg"><i class="wt-dot wt-dot-amber"></i><span>Ground 3 is weak — add Supreme Court precedent</span><em>→</em></div>
+                          <div class="wt-as-sg"><i class="wt-dot wt-dot-green"></i><span>Prayer section can be more specific</span><em>→</em></div>
+                          <div class="wt-as-sg"><i class="wt-dot wt-dot-green"></i><span>Cite §57 CrPC for custody computation</span><em>→</em></div>
+                          <div class="wt-as-sg"><i class="wt-dot wt-dot-amber"></i><span>Update §302 IPC → §103 BNS, 2023</span><em>→</em></div>
+                          <div class="wt-as-sg"><i class="wt-dot wt-dot-green"></i><span>Add address proof annexure reference</span><em>→</em></div>
+                        </div>
+                      </aside>
+                    </div>
+                    <!-- footer -->
+                    <div class="wt-ed-foot"><span>Page 1 of 1</span><span class="wt-ed-foot-w" id="wtWordCount">182 words</span><span class="wt-ed-zoom"><i>−</i><em>100%</em><i>+</i></span></div>
+                  </div>
+                </section>
+
+                <!-- animated software cursor -->
+                <div class="wt-cursor" id="wtCursor" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 3l14 7-6 1.5L10 18 5 3z" fill="#fff" stroke="#1D2939" stroke-width="1.3" stroke-linejoin="round"/></svg>
+                  <span class="wt-cursor-ripple"></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- progress + controls -->
+            <div class="wt-controls">
+              <button class="wt-ctrl wt-play" id="wtPlay" type="button" aria-label="Pause walkthrough">
+                <svg class="wt-ic-pause" width="13" height="13" viewBox="0 0 16 16" fill="currentColor"><rect x="3" y="2.5" width="3.4" height="11" rx="1"/><rect x="9.6" y="2.5" width="3.4" height="11" rx="1"/></svg>
+                <svg class="wt-ic-play" width="13" height="13" viewBox="0 0 16 16" fill="currentColor" hidden><path d="M4 2.5 13 8l-9 5.5V2.5z"/></svg>
+              </button>
+              <button class="wt-ctrl wt-step" id="wtPrev" type="button" aria-label="Previous scene"><svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M10 3 5 8l5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <div class="wt-prog" id="wtProg" role="tablist" aria-label="Walkthrough beats">
+                <button class="wt-seg-i" data-go="1" role="tab" aria-label="1. Upload"><span></span></button>
+                <button class="wt-seg-i" data-go="2" role="tab" aria-label="2. Read & verify"><span></span></button>
+                <button class="wt-seg-i" data-go="3" role="tab" aria-label="3. Matter"><span></span></button>
+                <button class="wt-seg-i" data-go="4" role="tab" aria-label="4. Fact memory"><span></span></button>
+                <button class="wt-seg-i" data-go="5" role="tab" aria-label="5. Ask"><span></span></button>
+                <button class="wt-seg-i" data-go="6" role="tab" aria-label="6. Draft"><span></span></button>
+              </div>
+              <button class="wt-ctrl wt-step" id="wtNext" type="button" aria-label="Next scene"><svg width="12" height="12" viewBox="0 0 16 16" fill="none"><path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+              <span class="wt-caption" id="wtCaption">Bring the case file in</span>
+            </div>
+          </div>
+          <div class="demo-shadow" aria-hidden="true"></div>
+        </div>
+      </div>
+      <a href="#philosophy" class="hero-scroll-cue" aria-label="Scroll to see more">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ===== MARQUEE ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marqueeTrack">
+        <span class="marquee-group">
+          <span>Case-first, not web-first</span><i>✦</i><span>Hindi-first</span><i>✦</i><span>Source-linked answers</span><i>✦</i><span>Privacy-first</span><i>✦</i><span>Built for Indian legal practice</span><i>✦</i><span>Your documents before the web</span><i>✦</i>
+        </span>
+        <span class="marquee-group">
+          <span>Case-first, not web-first</span><i>✦</i><span>Hindi-first</span><i>✦</i><span>Source-linked answers</span><i>✦</i><span>Privacy-first</span><i>✦</i><span>Built for Indian legal practice</span><i>✦</i><span>Your documents before the web</span><i>✦</i>
+        </span>
+      </div>
+    </div>
+
+    <!-- ===== 2. CASE-FIRST PHILOSOPHY ===== -->
+    <section class="philo" id="philosophy">
+      <div class="container">
+        <div class="philo-head">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>Case-first. Not web-first.</p>
+          <h2 class="section-headline split-words">Your case file is your first research database.</h2>
+        </div>
+        <div class="philo-grid">
+          <div class="philo-body" data-reveal>
+            <p>Most AI tools start with the web. <strong>LawVriksh starts with your own case files.</strong></p>
+            <p>Because for serious legal work, research does not begin with more online information. It begins with understanding the facts already inside the matter — the pleadings, orders, FIRs, notices, replies, annexures, dates, evidence, and prior drafts your case is built on.</p>
+            <p>LawVriksh helps legal professionals digitize, organize, and understand their own documents first. Every document becomes part of a trusted case intelligence system — connected to its source, structured for review, and ready for drafting, chronology, research, and hearing preparation.</p>
+          </div>
+          <aside class="philo-visual" data-reveal aria-hidden="true">
+            <div class="pv-stack">
+              <div class="pv-card pv-web">
+                <span class="pv-tag">The web</span>
+                <span class="pv-line w80"></span>
+                <span class="pv-line w60"></span>
+                <span class="pv-line w70"></span>
+                <span class="pv-foot">generic · unverifiable · second</span>
+              </div>
+              <div class="pv-card pv-case">
+                <span class="pv-tag pv-tag-accent">Your case file</span>
+                <span class="pv-doc-row"><i class="pv-doc-ic">PDF</i><span>chargesheet_scan.pdf</span></span>
+                <span class="pv-doc-row"><i class="pv-doc-ic">आ</i><span>आदेश — court order</span></span>
+                <span class="pv-doc-row"><i class="pv-doc-ic">FIR</i><span>FIR copy &amp; annexures</span></span>
+                <span class="pv-foot pv-foot-accent">source-linked · verified · first</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+        <p class="philo-closing" data-reveal>Professional integrity begins with <em>source integrity.</em></p>
+        <div class="philo-micro" data-reveal-group>
+          <span data-reveal>Trust your own case database before trusting the web.</span>
+          <span data-reveal>Digitize the case first. Research the web second.</span>
+          <span data-reveal>Recall facts. Frame matters. Generate matter-wise insights.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3+4. PROBLEM → RELIEF (sticky stage) ===== -->
+    <section class="pas" id="problem">
+      <div class="container pas-grid">
+        <div class="pas-copy">
+          <div class="pas-block" data-stage="1" id="pasProblem">
+            <p class="eyebrow"><span class="eyebrow-dot"></span>The night before</p>
+            <h2 class="pas-headline split-words">And the night before the hearing, all of it lands on you.</h2>
+            <p class="pas-body">
+              It is 11:30 PM. You are scrolling through months of chats for one attachment,
+              re-reading the same chargesheet, checking a citation in a junior's draft, and
+              trying to remember where a key fact came from.
+            </p>
+            <p class="pas-body">
+              The work gets done — but not at the standard your name deserves, and not at this hour.
+            </p>
+          </div>
+          <div class="pas-block" data-stage="3" id="pasSolve">
+            <p class="eyebrow"><span class="eyebrow-dot"></span>The relief</p>
+            <h2 class="pas-headline split-words">Every matter prepared to your standard. Without the late nights.</h2>
+            <p class="pas-body">
+              LawVriksh reads your case files and prepares review-ready fact notes, chronology,
+              source-linked answers, matter-wise insights, and drafts — from the documents you
+              upload and verify.
+            </p>
+            <div class="pas-actions">
+              <a href="#cta" class="btn btn-primary" data-magnetic>
+                <span>Secure Your Access</span>
+                <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+            <ul class="trust-line pas-trust">
+              <li>Privacy-first document handling</li>
+              <li>Your files never train someone else's AI</li>
+              <li>Every answer is source-linked</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- sticky visual stage -->
+        <div class="pas-stage-wrap" aria-hidden="true">
+          <div class="pas-stage" id="pasStage">
+            <div class="chaos-layer" id="chaosLayer">
+              <div class="chaos-card cc-1" data-chaos><span class="cc-tag cc-wa">WhatsApp</span><span class="cc-line w70"></span><span class="cc-line w50"></span><span class="cc-file"><svg class="ic-clip" width="11" height="11" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M11 5 6.2 9.8a1.8 1.8 0 0 0 2.6 2.6l5-5a3.2 3.2 0 0 0-4.6-4.6l-5.3 5.3a4.6 4.6 0 0 0 6.6 6.6L15 11" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>order_final(2).jpg</span></div>
+              <div class="chaos-card cc-2" data-chaos><span class="cc-tag cc-pdf">PDF · 400 pp</span><span class="cc-name">chargesheet_scan.pdf</span><span class="cc-line w80"></span><span class="cc-line w60"></span></div>
+              <div class="chaos-card cc-3" data-chaos><span class="cc-tag cc-mail">Email</span><span class="cc-name">Draft_FINAL_v3 (junior)</span><span class="cc-line w60"></span></div>
+              <div class="chaos-card cc-4 cc-sticky" data-chaos><span class="cc-note">Hearing —<br/>14th? 19th??</span></div>
+              <div class="chaos-card cc-5" data-chaos><span class="cc-tag cc-pdf">Scan</span><span class="cc-name">FIR copy (blurry)</span><span class="cc-line w70"></span></div>
+              <div class="chaos-card cc-6" data-chaos><span class="cc-tag cc-wa">WhatsApp</span><span class="cc-line w60"></span><span class="cc-file"><svg class="ic-clip" width="11" height="11" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M11 5 6.2 9.8a1.8 1.8 0 0 0 2.6 2.6l5-5a3.2 3.2 0 0 0-4.6-4.6l-5.3 5.3a4.6 4.6 0 0 0 6.6 6.6L15 11" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>vakalatnama.pdf</span></div>
+            </div>
+
+            <div class="order-card" id="orderCard">
+              <div class="order-head">
+                <img src="Assets/LawVrikshLOGO.png" alt="" class="order-logo" />
+                <div><strong>State v. Sharma</strong><span>Everything in its place</span></div>
+              </div>
+              <div class="order-row"><i class="order-check"></i><span>14 documents — indexed &amp; searchable</span><b class="demo-chip">sources</b></div>
+              <div class="order-row"><i class="order-check"></i><span>32 facts extracted with dates</span><b class="demo-chip">linked</b></div>
+              <div class="order-row"><i class="order-check"></i><span>Hearing — 19 Jun, in your calendar</span><b class="demo-chip">synced</b></div>
+              <div class="order-row order-row-draft"><i class="order-check"></i><span>Bail draft — <strong>ready for review</strong></span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. WHAT LAWVRIKSH DOES ===== -->
+    <section class="features" id="features">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>What LawVriksh does</p>
+          <h2 class="section-headline split-words">One workspace. Every matter at your standard.</h2>
+          <p class="section-sub">Read only the bold lines below and you will still know exactly what LawVriksh does for you.</p>
+        </div>
+
+        <div class="bento">
+          <!-- 01 -->
+          <article class="bento-card span-7" data-reveal>
+            <span class="bento-num">01</span>
+            <div class="bento-visual pf pf-search" data-pf aria-hidden="true">
+              <div class="pf-win">
+                <div class="pf-searchbar">
+                  <svg class="pf-search-ic" width="14" height="14" viewBox="0 0 16 16" fill="none"><circle cx="7" cy="7" r="4.5" stroke="currentColor" stroke-width="1.5"/><path d="m11 11 3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  <span class="pf-query">arrest<span class="pf-caret"></span></span>
+                  <kbd class="pf-kbd">⌘K</kbd>
+                </div>
+                <div class="pf-results">
+                  <div class="pf-res" style="--i:0"><span class="pf-tag t-doc">Doc</span><span class="pf-res-name">FIR_127.pdf — <em>arrest</em> memo</span><span class="pf-res-meta">p.2</span></div>
+                  <div class="pf-res" style="--i:1"><span class="pf-tag t-fact">Fact</span><span class="pf-res-name"><em>Arrest</em> — 15 Mar 2024</span><span class="pf-chip2">Order p.4</span></div>
+                  <div class="pf-res" style="--i:2"><span class="pf-tag t-draft">Draft</span><span class="pf-res-name">Bail reply — <em>arrest</em> grounds</span><span class="pf-res-meta">v3</span></div>
+                  <div class="pf-res" style="--i:3"><span class="pf-tag t-date">Date</span><span class="pf-res-name">Next hearing — 18 Jun 2026</span><span class="pf-res-meta">5d</span></div>
+                </div>
+              </div>
+            </div>
+            <h3 class="bento-title">Find any document, fact, draft, or deadline in seconds.</h3>
+            <p class="bento-body"><em>File chaos, ended.</em> Open any matter and see everything — <strong>documents, facts, deadlines, drafts, hearing dates, notes, and source references</strong> — in one organized workspace.</p>
+          </article>
+
+          <!-- 02 -->
+          <article class="bento-card span-5" data-reveal>
+            <span class="bento-num">02</span>
+            <div class="bento-visual pf pf-ask" data-pf aria-hidden="true">
+              <div class="pf-win">
+                <div class="pf-q" style="--i:0">What does the FIR say about the arrest date?</div>
+                <div class="pf-a" style="--i:1">
+                  <span class="pf-a-ic"><img src="Assets/LawVrikshLOGO.png" alt="" /></span>
+                  <div class="pf-a-body">
+                    Arrested on <b>03 Apr 2026, 6:40 AM</b>, produced before the Magistrate.
+                    <button class="pf-cite">FIR_127.pdf · p.2 ¶4</button>
+                    <div class="pf-peek">
+                      <span class="pf-peek-t">FIR_127.pdf — p.2</span>
+                      <span class="pf-pl"></span>
+                      <span class="pf-pl hl"></span>
+                      <span class="pf-pl hl short"></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <h3 class="bento-title">Every answer shows its source — your documents, not the internet.</h3>
+            <p class="bento-body">Ask questions from your own matter files. LawVriksh answers from your uploaded documents and <strong>shows where every fact came from</strong>.</p>
+          </article>
+
+          <!-- 03 -->
+          <article class="bento-card span-5" data-reveal>
+            <span class="bento-num">03</span>
+            <div class="bento-visual pf pf-ocr" data-pf aria-hidden="true">
+              <div class="pf-doc">
+                <span class="pf-script">हिन्दी · 98%</span>
+                <span class="pf-stamp"></span>
+                <span class="pf-dl dev">आदेश दिनांक 15-03-2024</span>
+                <span class="pf-dl dev">धारा 302 IPC</span>
+                <span class="pf-dl"></span>
+                <span class="pf-dl short"></span>
+                <i class="pf-beam"></i>
+              </div>
+              <span class="pf-arrow">→</span>
+              <div class="pf-facts">
+                <span class="pf-fact" style="--i:0">Section 302 IPC <em>Order p.1</em></span>
+                <span class="pf-fact" style="--i:1">Order date — 15 Mar 2024 <em>p.1</em></span>
+                <span class="pf-fact verified" style="--i:2">Arrest — 15 Mar 2024 <em>p.2 ✓</em></span>
+              </div>
+            </div>
+            <h3 class="bento-title">A scanned order becomes fact notes in minutes.</h3>
+            <p class="bento-body">Photocopied, stamped, smudged, or non-selectable PDFs — LawVriksh reads them, <strong>extracts facts and dates</strong>, and structures them for review.</p>
+          </article>
+
+          <!-- 04 -->
+          <article class="bento-card span-7 bento-quote" data-reveal>
+            <span class="bento-num">04</span>
+            <p class="bento-pull">"AI should not replace legal judgment. It should prepare work for review."</p>
+            <h3 class="bento-title">Drafts arrive prepared. Your judgment stays in charge.</h3>
+            <p class="bento-body">Every draft is built from facts already extracted from your case documents — <strong>source-linked, review-ready, and waiting for your call</strong>.</p>
+            <div class="bento-visual pf pf-draft is-bottom" data-pf aria-hidden="true">
+              <div class="pf-steps">
+                <span class="pf-step" style="--i:0">Read context</span>
+                <span class="pf-step" style="--i:1">Extract facts</span>
+                <span class="pf-step" style="--i:2">Outline</span>
+                <span class="pf-step" style="--i:3">Draft</span>
+                <span class="pf-step is-last" style="--i:4">Format</span>
+              </div>
+              <div class="pf-draftdoc">
+                <span class="pf-dt">Bail Application — State v. Ramesh Kumar</span>
+                <p class="pf-dp">The accused was arrested on <b>15 Mar 2024</b> <button class="pf-cite">FIR p.2</button> and has remained in judicial custody for <span class="pf-ai">[AI: confirm duration]</span>.</p>
+                <div class="pf-checks">
+                  <span class="ok">Facts linked 4 / 5</span>
+                  <span class="ok">Citations 3</span>
+                  <span class="warn">1 [AI] to resolve</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 -->
+          <article class="bento-card span-4 bento-hindi" data-reveal>
+            <span class="bento-num">05</span>
+            <div class="bento-visual pf pf-hindi" data-pf aria-hidden="true">
+              <p class="pf-hline dev">माननीय न्यायालय ने <mark style="--i:0">धारा 302</mark> के अंतर्गत <mark style="--i:1">दिनांक 15-03-2024</mark> को आदेश पारित किया।</p>
+              <div class="pf-maps">
+                <div class="pf-maprow" style="--i:2"><span class="pf-htok dev">धारा 302</span><span class="pf-mapar">→</span><span class="pf-etok">Section 302 IPC</span></div>
+                <div class="pf-maprow" style="--i:3"><span class="pf-htok dev">15-03-2024</span><span class="pf-mapar">→</span><span class="pf-etok">15 Mar 2024 · order date</span></div>
+              </div>
+            </div>
+            <h3 class="bento-title"><span class="flag-in" aria-hidden="true"></span> Works in Hindi, because your courts do.</h3>
+            <p class="bento-body">Hindi orders, FIRs, pleadings, circulars, and mixed-language documents are <strong>read for Indian legal practice</strong> — not only English-first workflows.</p>
+          </article>
+
+          <!-- 06 -->
+          <article class="bento-card span-4" data-reveal>
+            <span class="bento-num">06</span>
+            <div class="bento-visual pf pf-recall" data-pf aria-hidden="true">
+              <div class="pf-rrow" style="--i:0"><span class="pf-rtype">Recall</span><span class="pf-rtext">Prior bail order — same accused</span><span class="pf-chip2">2024</span></div>
+              <div class="pf-rrow" style="--i:1"><span class="pf-rtype">Connect</span><span class="pf-rtext">Same complainant, 2 FIRs</span><span class="pf-chip2">linked</span></div>
+              <div class="pf-rrow is-ok" style="--i:2"><span class="pf-rtype is-ok">Frame</span><span class="pf-rtext">Strongest ground — parity</span><span class="pf-tick">✓</span></div>
+            </div>
+            <h3 class="bento-title">Recall facts. Frame matters. Prepare stronger cases.</h3>
+            <p class="bento-body">LawVriksh helps you recall previous facts, connect documents, understand the matter, and <strong>frame your case from your own database</strong>.</p>
+          </article>
+
+          <!-- 07 -->
+          <article class="bento-card span-4" data-reveal>
+            <span class="bento-num">07</span>
+            <div class="bento-visual pf pf-memory" data-pf aria-hidden="true">
+              <span class="pf-mlabel">From your past cases</span>
+              <div class="pf-mitem" style="--i:0"><span class="pf-mtype">Judgment</span><span class="pf-mtext">Rahul Sharma vs State — bail granted</span><span class="pf-muse">Use</span></div>
+              <div class="pf-mitem" style="--i:1"><span class="pf-mtype">Argument</span><span class="pf-mtext">Parity ground — drafting notes</span><span class="pf-muse">Link</span></div>
+              <div class="pf-mitem" style="--i:2"><span class="pf-mtype">Citation</span><span class="pf-mtext">K. Bhaskaran v. Sankaran</span><span class="pf-muse">Use</span></div>
+            </div>
+            <h3 class="bento-title">Your past cases prepare your future ones.</h3>
+            <p class="bento-body"><em>"The future chamber will not just be bigger. It will be better organized."</em> LawVriksh builds a <strong>living memory of your practice</strong> — surfacing relevant facts, documents, and matter intelligence when you need them.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. CASE INTELLIGENCE LAYER ===== -->
+    <section class="intel" id="intelligence">
+      <div class="container">
+        <div class="intel-top">
+          <div class="section-head intel-head">
+            <p class="eyebrow"><span class="eyebrow-dot"></span>Case intelligence system</p>
+            <h2 class="section-headline split-words">From scattered files to source-linked matter memory.</h2>
+            <p class="section-sub">LawVriksh converts every uploaded document into structured matter intelligence — facts, dates, parties, events, document references, and source links you can review, verify, and reuse.</p>
+          </div>
+          <div class="intel-core" data-reveal aria-hidden="true">
+            <span class="ic-core-files">
+              <i></i><i></i><i></i><i></i><i></i>
+            </span>
+            <span class="ic-core-node">
+              <img src="Assets/LawVrikshLOGO.png" alt="" />
+              <em>Matter memory</em>
+            </span>
+          </div>
+        </div>
+
+        <div class="intel-grid" data-reveal-group>
+          <article class="intel-block" data-reveal>
+            <span class="intel-ic">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="5" y="3" width="11" height="15" rx="1.5" stroke="currentColor" stroke-width="1.6"/><path d="M8 3v15M19 7v12.5a1.5 1.5 0 0 1-1.5 1.5H8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Documents</h3>
+            <p>Upload and organize case files matter-wise.</p>
+          </article>
+          <article class="intel-block" data-reveal>
+            <span class="intel-ic">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M7 12h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <h3>OCR</h3>
+            <p>Convert scanned or non-selectable PDFs into readable case documents.</p>
+          </article>
+          <article class="intel-block" data-reveal>
+            <span class="intel-ic">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 6h11M5 12h14M5 18h9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="20" cy="6" r="1.6" fill="currentColor"/></svg>
+            </span>
+            <h3>Facts</h3>
+            <p>Extract key facts, dates, parties, issues, and events.</p>
+          </article>
+          <article class="intel-block" data-reveal>
+            <span class="intel-ic">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 4v16" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="6" cy="8" r="2.2" stroke="currentColor" stroke-width="1.6"/><circle cx="6" cy="16" r="2.2" stroke="currentColor" stroke-width="1.6"/><path d="M10 8h8M10 16h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Chronology</h3>
+            <p>Build accurate matter timelines from verified facts.</p>
+          </article>
+          <article class="intel-block" data-reveal>
+            <span class="intel-ic">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3a6 6 0 0 0-4 10.5c.6.6 1 1.4 1 2.2V17h6v-1.3c0-.8.4-1.6 1-2.2A6 6 0 0 0 12 3Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.5 20.5h5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Insights</h3>
+            <p>Generate document-wise and matter-wise understanding.</p>
+          </article>
+          <article class="intel-block" data-reveal>
+            <span class="intel-ic">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m4 20 1-4L16 5a2 2 0 0 1 3 3L8 19l-4 1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="m14 7 3 3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+            </span>
+            <h3>Drafting</h3>
+            <p>Prepare drafts from source-linked matter memory.</p>
+          </article>
+          <article class="intel-block" data-reveal>
+            <span class="intel-ic">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 12a8 8 0 1 1 2.4 5.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M4 20v-4h4M12 8v4l3 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+            <h3>Recall</h3>
+            <p>Find previous facts, documents, arguments, and references when the matter needs them again.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 7. HOW IT WORKS ===== -->
+    <section class="how" id="how">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>How it works</p>
+          <h2 class="section-headline split-words">Digitize the case. Verify the facts. Prepare from source-linked memory.</h2>
+        </div>
+
+        <ol class="steps">
+          <span class="steps-rail" aria-hidden="true"><span class="steps-rail-fill" id="stepsFill"></span></span>
+          <li class="step" data-reveal>
+            <span class="step-num">01</span>
+            <div class="step-body">
+              <h3>Create a matter.</h3>
+              <p>Add the case name, parties, deadlines, hearing dates, and basic matter details.</p>
+            </div>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step-num">02</span>
+            <div class="step-body">
+              <h3>Upload your documents.</h3>
+              <p>Upload pleadings, orders, FIRs, notices, replies, annexures, evidence, drafts, and scanned PDFs.</p>
+            </div>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step-num">03</span>
+            <div class="step-body">
+              <h3>Review OCR and extracted text.</h3>
+              <p>Scanned or non-selectable documents are processed and prepared for correction, review, and use.</p>
+            </div>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step-num">04</span>
+            <div class="step-body">
+              <h3>Extract and verify facts.</h3>
+              <p>LawVriksh identifies important facts, dates, parties, events, and references. You stay in control by reviewing and verifying them.</p>
+            </div>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step-num">05</span>
+            <div class="step-body">
+              <h3>Generate chronology and insights.</h3>
+              <p>Verified facts become timelines, matter summaries, document insights, and case intelligence.</p>
+            </div>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step-num">06</span>
+            <div class="step-body">
+              <h3>Draft and research from your own database.</h3>
+              <p>Prepare drafts, answers, notes, and arguments from your own verified matter memory — before relying on the web.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== 8. ENTERPRISE BRIDGE ===== -->
+    <section class="ent" id="enterprise">
+      <div class="container">
+        <div class="ent-panel" data-reveal>
+          <div class="ent-glow" aria-hidden="true"></div>
+          <div class="ent-copy">
+            <p class="eyebrow ent-eyebrow"><span class="eyebrow-dot"></span>For legal teams</p>
+            <h2 class="ent-headline">LawVriksh for Enterprises</h2>
+            <p class="ent-body">For enterprises, legal departments, and panel administrators, LawVriksh extends the same case intelligence layer into legal operations workflows — track circulars, dissect reply PDFs, extract annexures, link amendments, and maintain source-linked review without scattered Excel sheets and email chains.</p>
+            <a href="enterprise.html" class="btn btn-light btn-lg" data-magnetic>
+              <span>Explore Enterprise Console</span>
+              <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+          <ul class="ent-cases">
+            <li>Circular and notification tracking</li>
+            <li>Reply PDF dissection</li>
+            <li>Annexure extraction</li>
+            <li>Amendment and version linking</li>
+            <li>Legal panel update management</li>
+            <li>Review and approval workflows</li>
+            <li>Internal legal knowledge repository</li>
+            <li>Audit-ready update history</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 9. CIRCULARS & NOTIFICATIONS ===== -->
+    <section class="circ" id="circulars">
+      <div class="container circ-grid">
+        <div class="circ-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>Circulars &amp; Notifications</p>
+          <h2 class="section-headline split-words">Structured circular intelligence for Indian legal work.</h2>
+          <p class="circ-body">Access relevant circulars and notifications with clean summaries, source references, amendment links, and document-level context.</p>
+          <p class="circ-body">For public users, this works as a structured legal update repository. For enterprises, it becomes a private legal operations workflow for circular tracking, reply extraction, amendment linking, and panel communication.</p>
+          <a href="#" class="btn btn-outline btn-lg">
+            <span>View Circulars &amp; Notifications</span>
+            <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+        <aside class="circ-visual" data-reveal aria-hidden="true">
+          <div class="circ-card">
+            <div class="circ-card-head">
+              <span class="circ-tag">Circular</span>
+              <span class="circ-ref">No. F.12/2026 · 04 Jun 2026</span>
+            </div>
+            <span class="circ-title">Amendment to stamp duty exemption — commercial leases</span>
+            <div class="circ-sum">
+              <span class="circ-sum-label">Summary</span>
+              <span class="pv-line w90"></span>
+              <span class="pv-line w75"></span>
+              <span class="pv-line w60"></span>
+            </div>
+            <div class="circ-links">
+              <span class="circ-link"><i></i>Amends Circular F.07/2024</span>
+              <span class="circ-link"><i></i>Annexure A1 · extracted</span>
+              <span class="circ-link circ-link-src">Source p.3 ¶2</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ===== 10. TRUST ===== -->
+    <section class="trust-sec" id="trust">
+      <div class="container">
+        <div class="section-head trust-head">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>Built for trust-sensitive work</p>
+          <h2 class="section-headline split-words">Professional integrity begins with source integrity.</h2>
+          <p class="section-sub">LawVriksh is designed for professionals who cannot rely on generic answers without verification. Every important fact, draft reference, chronology event, and answer is connected back to its original source document — so you stay in control.</p>
+        </div>
+        <ul class="trust-points" data-reveal-group>
+          <li data-reveal>
+            <i class="tp-check"></i>
+            <div class="tp-body">
+              <h3>Source-linked outputs</h3>
+              <p>Every fact, draft, and answer carries a link back to the exact document it came from.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <i class="tp-check"></i>
+            <div class="tp-body">
+              <h3>Review-first workflow</h3>
+              <p>Nothing is treated as final until you verify it. LawVriksh prepares — you approve.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <i class="tp-check"></i>
+            <div class="tp-body">
+              <h3>Matter-wise document memory</h3>
+              <p>Each case keeps its own organized memory of facts, files, dates, and references.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <i class="tp-check"></i>
+            <div class="tp-body">
+              <h3>Privacy-first handling</h3>
+              <p>Your documents stay private — never pooled or used to train public models.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <i class="tp-check"></i>
+            <div class="tp-body">
+              <h3>Hindi-first practice support</h3>
+              <p>Built for Hindi orders, Indian courts, and the realities of local practice.</p>
+            </div>
+          </li>
+          <li data-reveal>
+            <i class="tp-check"></i>
+            <div class="tp-body">
+              <h3>Prepares, never replaces</h3>
+              <p>The tool does the groundwork. The professional always keeps the final call.</p>
+            </div>
+          </li>
+          <li class="tp-feature" data-reveal>
+            <span class="tp-feature-label">The principle</span>
+            <p>Your own database before the web — research begins inside your matter, not with generic answers from the internet.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 11. SOCIAL PROOF ===== -->
+    <section class="proof" id="proof">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>From the chambers</p>
+          <h2 class="section-headline split-words">Trusted where it matters — in practice.</h2>
+          <p class="section-sub">Early access advocates, in their own words.</p>
+        </div>
+
+        <div class="proof-grid">
+          <figure class="review" data-reveal>
+            <blockquote>"I stopped re-reading the same chargesheet three times. LawVriksh shows me the paragraph behind every fact — I verify in seconds and move on."</blockquote>
+            <figcaption>
+              <span class="avatar"><span class="avatar-init">VR</span><img src="https://i.pravatar.cc/120?img=68" alt="" loading="lazy" onerror="this.style.display='none'" /></span>
+              <span class="review-who"><strong>Adv. Vikram Rathi</strong><span>Criminal Defence · Delhi District Courts</span></span>
+            </figcaption>
+          </figure>
+
+          <figure class="review" data-reveal>
+            <blockquote>"My junior's drafts now arrive with every citation pinned to its source. I correct less, and I trust more. That changes how a chamber works."</blockquote>
+            <figcaption>
+              <span class="avatar"><span class="avatar-init">MK</span><img src="https://i.pravatar.cc/120?img=45" alt="" loading="lazy" onerror="this.style.display='none'" /></span>
+              <span class="review-who"><strong>Meera Krishnan</strong><span>Senior Advocate · Madras High Court</span></span>
+            </figcaption>
+          </figure>
+
+          <figure class="review" data-reveal>
+            <blockquote>"Hindi orders used to mean a day of re-typing. Now they become fact notes before my chai goes cold."</blockquote>
+            <figcaption>
+              <span class="avatar"><span class="avatar-init">RY</span><img src="https://i.pravatar.cc/120?img=14" alt="" loading="lazy" onerror="this.style.display='none'" /></span>
+              <span class="review-who"><strong>Adv. Ramesh Yadav</strong><span>Civil Practice · Lucknow</span></span>
+            </figcaption>
+          </figure>
+
+          <figure class="review" data-reveal>
+            <blockquote>"It only answers from my own files — and shows me exactly where. That's the only kind of AI I'd let anywhere near my practice."</blockquote>
+            <figcaption>
+              <span class="avatar"><span class="avatar-init">DM</span><img src="https://i.pravatar.cc/120?img=53" alt="" loading="lazy" onerror="this.style.display='none'" /></span>
+              <span class="review-who"><strong>Dhruv Malhotra</strong><span>Advocate-on-Record · Supreme Court of India</span></span>
+            </figcaption>
+          </figure>
+
+          <figure class="review" data-reveal>
+            <blockquote>"The night before a hearing finally looks like an evening — not an all-nighter with six tied files and a phone torch."</blockquote>
+            <figcaption>
+              <span class="avatar"><span class="avatar-init">SQ</span><img src="https://i.pravatar.cc/120?img=26" alt="" loading="lazy" onerror="this.style.display='none'" /></span>
+              <span class="review-who"><strong>Adv. Sana Qureshi</strong><span>Family Law · Bhopal</span></span>
+            </figcaption>
+          </figure>
+
+          <figure class="review" data-reveal>
+            <blockquote>"Our chamber of six finally works at one standard. I open a matter and it is simply… ready."</blockquote>
+            <figcaption>
+              <span class="avatar"><span class="avatar-init">AI</span><img src="https://i.pravatar.cc/120?img=38" alt="" loading="lazy" onerror="this.style.display='none'" /></span>
+              <span class="review-who"><strong>Adv. Ananya Iyer</strong><span>Chamber Lead · Pune</span></span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 12. FOUNDER NOTE ===== -->
+    <section class="vision" id="founder">
+      <div class="container vision-grid">
+        <div class="vision-left">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>Why we built LawVriksh</p>
+          <h2 class="vision-headline split-words">Built from a different belief.</h2>
+
+          <div class="founders" data-reveal>
+            <figure class="founder">
+              <span class="founder-photo">
+                <span class="founder-init">SS</span>
+                <img src="https://i.pravatar.cc/240?img=12" alt="Sahil Saurav" loading="lazy" onerror="this.style.display='none'" />
+              </span>
+              <figcaption>
+                <strong>Sahil Saurav</strong>
+                <span>Founder &amp; CEO</span>
+              </figcaption>
+            </figure>
+            <figure class="founder">
+              <span class="founder-photo">
+                <span class="founder-init">AM</span>
+                <img src="https://i.pravatar.cc/240?img=59" alt="Arjun Mehta" loading="lazy" onerror="this.style.display='none'" />
+              </span>
+              <figcaption>
+                <strong>Arjun Mehta</strong>
+                <span>Co-founder &amp; CTO</span>
+              </figcaption>
+            </figure>
+            <figure class="founder">
+              <span class="founder-photo">
+                <span class="founder-init">PN</span>
+                <img src="https://i.pravatar.cc/240?img=47" alt="Priya Nair" loading="lazy" onerror="this.style.display='none'" />
+              </span>
+              <figcaption>
+                <strong>Adv. Priya Nair</strong>
+                <span>Co-founder, Legal</span>
+              </figcaption>
+            </figure>
+            <figure class="founder">
+              <span class="founder-photo">
+                <span class="founder-init">KS</span>
+                <img src="https://i.pravatar.cc/240?img=32" alt="Kavya Sharma" loading="lazy" onerror="this.style.display='none'" />
+              </span>
+              <figcaption>
+                <strong>Kavya Sharma</strong>
+                <span>Co-founder, Product</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="vision-letter">
+          <p class="vision-lede" data-reveal>
+            We built LawVriksh from a different belief: that AI should prepare work for your
+            judgment — not replace it.
+          </p>
+          <p data-reveal>
+            Every advocate, from a junior in a district court to a senior counsel in the High
+            Court, deserves work prepared to their standard — from their own documents.
+          </p>
+          <p data-reveal>
+            We build for Indian practice. For Hindi orders, stamped FIRs, scanned pleadings,
+            annexures, and chambers that run on trust.
+          </p>
+          <p data-reveal>
+            For the advocate who walks into a hearing fully prepared — not because they stayed
+            up until midnight, but because their tools finally kept up with them.
+          </p>
+          <p class="vision-tagline" data-reveal><em>Your facts. Your sources. Your standard of practice.</em></p>
+
+          <!-- signature placeholder: swap .vision-signature for the CEO's real signature image -->
+          <div class="vision-sign" data-reveal>
+            <span class="vision-signature" aria-hidden="true">Sahil Saurav</span>
+            <span class="vision-sign-name">Sahil Saurav</span>
+            <span class="vision-sign-role">Founder &amp; CEO, LawVriksh</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 13. FAQ ===== -->
+    <section class="faq" id="faq">
+      <div class="container faq-inner">
+        <div class="section-head faq-head">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>Before you ask</p>
+          <h2 class="section-headline split-words">Questions, answered plainly.</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item" data-reveal>
+            <button class="faq-q" aria-expanded="false">
+              <span>Is my data used to train AI models?</span>
+              <i class="faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-a"><p>No — never. Your documents stay yours. They are not used to train our models or anyone else's, and no other user can ever see them. Your files exist for one purpose only: preparing your matters.</p></div>
+          </div>
+
+          <div class="faq-item" data-reveal>
+            <button class="faq-q" aria-expanded="false">
+              <span>Where is my data stored?</span>
+              <i class="faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-a"><p>On servers located in India, end-to-end. LawVriksh is built around privacy-first document handling, and your case files never leave Indian infrastructure.</p></div>
+          </div>
+
+          <div class="faq-item" data-reveal>
+            <button class="faq-q" aria-expanded="false">
+              <span>Can it really read scanned and Hindi documents?</span>
+              <i class="faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-a"><p>Yes. Photocopied, stamped, smudged — LawVriksh reads scanned orders, FIRs, and pleadings natively in Hindi and English, then extracts every fact and date into structured, source-linked notes.</p></div>
+          </div>
+
+          <div class="faq-item" data-reveal>
+            <button class="faq-q" aria-expanded="false">
+              <span>Will it invent citations or facts?</span>
+              <i class="faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-a"><p>No. Every answer is drawn only from documents you uploaded, and every fact carries a chip linking to the exact page and paragraph it came from. If you didn't upload it, we don't cite it — there is nothing to "hallucinate" from.</p></div>
+          </div>
+
+          <div class="faq-item" data-reveal>
+            <button class="faq-q" aria-expanded="false">
+              <span>What is Founding Member access?</span>
+              <i class="faq-icon" aria-hidden="true"></i>
+            </button>
+            <div class="faq-a"><p>We are opening LawVriksh to 250 Founding Members — advocates who shape the product with us. Founding Members get early access, priority onboarding for their chamber, and locked-in founding pricing for life.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 14. FINAL CTA ===== -->
+    <section class="cta" id="cta">
+      <div class="container">
+        <div class="cta-panel" data-reveal>
+          <div class="cta-glow" aria-hidden="true"></div>
+          <p class="eyebrow cta-eyebrow"><span class="eyebrow-dot"></span>Founding members</p>
+          <h2 class="cta-headline split-words">Walk into your next hearing fully prepared.</h2>
+          <p class="cta-sub">
+            Join India's case intelligence workspace built on your own documents.
+            <strong><span class="cta-count" id="ctaCount">250</span> Founding Member spots.</strong>
+          </p>
+          <a href="#" class="btn btn-light btn-lg" data-magnetic>
+            <span>Secure Your Access</span>
+            <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <ul class="trust-line cta-trust">
+            <li>Privacy-first document handling</li>
+            <li>Source-linked answers only</li>
+            <li><span class="flag-in" aria-hidden="true"></span> Built for Indian legal practice</li>
+            <li>Your documents before the web</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#top" class="nav-brand">
+            <img src="Assets/LawVrikshLOGO.png" alt="" class="nav-logo" />
+            <span class="nav-wordmark">Law<em>Vriksh</em></span>
+          </a>
+          <p class="footer-note"><em>Your facts. Your sources. Your standard of practice.</em></p>
+        </div>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="product.html">Product</a>
+          <a href="enterprise.html">Enterprise</a>
+          <a href="#circulars">Circulars &amp; Notifications</a>
+          <a href="#">Pricing</a>
+          <a href="#">Blogs</a>
+          <a href="#founder">About Us</a>
+          <a href="#">Contact</a>
+        </nav>
+      </div>
+      <div class="footer-giant" aria-hidden="true">LawVriksh</div>
+      <div class="footer-bottom">
+        <p>© 2026 LawVriksh. Made in India <span class="flag-in" aria-hidden="true"></span></p>
+        <p><em>Case-first. Source-linked. Built for Indian legal practice.</em></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollToPlugin.min.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/walkthrough.js?v=10"></script>
+</body>
+</html>
